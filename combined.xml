@@ -3,56 +3,428 @@
   <title>A Character Quiz — Combined Digest</title>
   <link>https://www.acharacterquiz.com</link>
   <description>News, politics, books, history, philosophy, and Chicago — merged into one feed</description>
-  <lastBuildDate>Mon, 30 Nov 2026 15:08:05 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 06:29:28 +0000</lastBuildDate>
   
+    <item>
+      <title>[News / World] Canadian government detects suspected AI-assisted cyberattack</title>
+      <link>https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack</link>
+      <description>NPR News: The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.</description>
+      <pubDate>Tue, 01 Dec 2026 06:21:51 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack</guid>
+    </item>
+    <item>
+      <title>[News / World] The retired Israeli generals protecting Palestinians from West Bank settler attacks</title>
+      <link>https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.</description>
+      <pubDate>Tue, 01 Dec 2026 06:12:20 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] North Korea’s Kim Jong Un travels to China for first state visit</title>
+      <link>https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss</link>
+      <description>Al Jazeera: Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.</description>
+      <pubDate>Tue, 01 Dec 2026 05:15:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Former Syrian general arrested for ties to 2013 chemical attack</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss</link>
+      <description>Al Jazeera: Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.</description>
+      <pubDate>Tue, 01 Dec 2026 04:51:49 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Court rejects Sarkozy appeal in Libya financing case</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss</link>
+      <description>Al Jazeera: A French appeals court has upheld former President Nicolas Sarkozy’s five-year prison sentence.</description>
+      <pubDate>Tue, 01 Dec 2026 04:47:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Anthropic unveils method to theoretically break post-quantum encryption</title>
+      <link>https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss</link>
+      <description>Al Jazeera: AI company says its discovery poses no practical threat to the security of encrypted information.</description>
+      <pubDate>Tue, 01 Dec 2026 04:02:53 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Canada says some websites may go offline after ‘AI-enabled’ cyberattacks</title>
+      <link>https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss</link>
+      <description>Al Jazeera: Foreign minister says Canada&amp;#039;s trade portal was temporarily suspended following a security breach.</description>
+      <pubDate>Tue, 01 Dec 2026 04:01:01 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] Miller predicts next 2 years will be ‘greatest we’ve had’</title>
+      <link>https://thehill.com/homenews/administration/6250162-miller-predicts-greatest-trump-years/</link>
+      <description>The Hill: White House chief of staff Stephen Miller offered a bullish outlook Monday for the remainder of President Trump’s second term, predicting that the final two years would be the greatest in American history as Republicans reel from bruising midterm losses and growing divisions within the party. “Next </description>
+      <pubDate>Tue, 01 Dec 2026 03:57:27 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/administration/6250162-miller-predicts-greatest-trump-years/</guid>
+    </item>
+    <item>
+      <title>[News / World] Houthis attack Saudi gas station as fighting in Yemen displaces 370,000</title>
+      <link>https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss</link>
+      <description>Al Jazeera: Drone attack on Khamis Mushait comes as displaced families in Yemen&amp;#039;s Taiz face worsening food shortages.</description>
+      <pubDate>Tue, 01 Dec 2026 03:47:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] First EPA soil update after Iowa Army detonation shows no elevated lead levels</title>
+      <link>https://thehill.com/policy/energy-environment/6250136-first-epa-soil-update-after-iowa-army-detonation-shows-no-elevated-lead-levels/</link>
+      <description>The Hill: The Environmental Protection Agency (EPA) said Monday that initial soil testing following the Army’s controlled detonation of lead azide munitions in Iowa showed no elevated levels of lead. The agency said it received laboratory results from 114 soil samples collected before and after Wednesday’s ex</description>
+      <pubDate>Tue, 01 Dec 2026 03:30:45 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/policy/energy-environment/6250136-first-epa-soil-update-after-iowa-army-detonation-shows-no-elevated-lead-levels/</guid>
+    </item>
+    <item>
+      <title>[News / World] Canada warns some public websites may go offline after detecting AI enabled cyber attack</title>
+      <link>https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack</link>
+      <description>The Guardian — World: &lt;p&gt;Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures&lt;/p&gt;&lt;p&gt;The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some pub</description>
+      <pubDate>Tue, 01 Dec 2026 03:19:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack</guid>
+    </item>
+    <item>
+      <title>[News / World] Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief</title>
+      <link>https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</link>
+      <description>NYT — World: Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.</description>
+      <pubDate>Tue, 01 Dec 2026 02:55:10 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump administration names self-described ‘MAHA Mom’ as acting FDA chief</title>
+      <link>https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/</link>
+      <description>The Hill: Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. announced Monday that Dr. Sara Brenner will take over as acting commissioner of the Food and Drug Administration (FDA), two weeks after President Trump withdrew his nominee to permanently lead the agency. Brenner, an ally of Kennedy’s “</description>
+      <pubDate>Tue, 01 Dec 2026 02:26:53 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/</guid>
+    </item>
+    <item>
+      <title>[News / World] Estonia shuts its border with Russia</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss</link>
+      <description>Al Jazeera: Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians</description>
+      <pubDate>Tue, 01 Dec 2026 02:23:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] First Palestinian to face death penalty under new law</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss</link>
+      <description>Al Jazeera: Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler.</description>
+      <pubDate>Tue, 01 Dec 2026 02:09:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] U.S. Military Kills 6 in Latest Caribbean Boat Strike</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html</link>
+      <description>NYT — Politics: The Trump administration has killed at least 250 since its boat strike campaign began last year.</description>
+      <pubDate>Tue, 01 Dec 2026 02:09:02 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/boat-strike-drugs-caribbean.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Los Angeles braces for &#x27;life-threatening&#x27; storms and flash floods</title>
+      <link>https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.</description>
+      <pubDate>Tue, 01 Dec 2026 02:05:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] Swing votes on procedural rule for permitting reform bill up in the air</title>
+      <link>https://thehill.com/homenews/house/6250074-house-permitting-reform-bill-uncertainty/</link>
+      <description>The Hill: The votes of lawmakers who could be key swings on a procedural rule that’s crucial to advancing a permitting reform bill were up in the air on Tuesday night. The rule vote, if passed, would set up debate and a final vote on the permitting reform bill, dubbed the Bipartisan American Affordability and</description>
+      <pubDate>Tue, 01 Dec 2026 02:02:21 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/house/6250074-house-permitting-reform-bill-uncertainty/</guid>
+    </item>
+    <item>
+      <title>[News / World] North Korea&#x27;s Kim Jong Un heads to China for first state visit</title>
+      <link>https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit</link>
+      <description>NPR News: It&#x27;s Kim&#x27;s second visit to China in a month. Observers say Kim&#x27;s train was expected to arrive in Beijing on Tuesday.</description>
+      <pubDate>Tue, 01 Dec 2026 01:47:24 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit</guid>
+    </item>
+    <item>
+      <title>[Politics] Judge Delays Execution of Fort Hood Shooter</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html</link>
+      <description>NYT — Politics: Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.</description>
+      <pubDate>Tue, 01 Dec 2026 01:41:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html</guid>
+    </item>
+    <item>
+      <title>[Politics] US military blows up another alleged drug trafficking boat, raising death toll to 250</title>
+      <link>https://thehill.com/policy/defense/6250040-us-military-destroys-drug-speedboat/</link>
+      <description>The Hill: The U.S. military blew up another alleged drug trafficking speedboat in the Caribbean on Monday, raising the total death toll to 250.  The U.S. Southern Command (Southcom) said the go-fast vessel was operating along “established narco-trafficking routes,” and intelligence revealed the vessel&amp;#8217;s</description>
+      <pubDate>Tue, 01 Dec 2026 00:59:09 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/policy/defense/6250040-us-military-destroys-drug-speedboat/</guid>
+    </item>
+    <item>
+      <title>[Politics] Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html</link>
+      <description>NYT — Politics: The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.</description>
+      <pubDate>Tue, 01 Dec 2026 00:34:14 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Why Is Kim Jong-un Going to China, and What’s in It for Xi?</title>
+      <link>https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html</link>
+      <description>NYT — World: The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.</description>
+      <pubDate>Tue, 01 Dec 2026 00:30:51 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Eight people arrested in Australia for allegedly assisting fugitive who gunned down police</title>
+      <link>https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Eight people have been arrested across three Australian states for assisting fugitive murderer Dezi Freeman.</description>
+      <pubDate>Tue, 01 Dec 2026 00:28:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] US judge pauses planned firing squad execution of Fort Hood attacker</title>
+      <link>https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Nidal Hasan was scheduled to be executed 3 December for the 2009 attack, during which he shot and killed 13 unarmed soldiers and injured dozens of others.</description>
+      <pubDate>Tue, 01 Dec 2026 00:21:48 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] El-Sayed meets Vance in Senate for ‘lovely, polite conversation’ about kids, healthcare</title>
+      <link>https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/</link>
+      <description>The Hill: Sen.-elect Abdul El-Sayed (D-Mich.) said he and Vice President Vance had a “lovely, polite conversation” when they met in the Senate on Monday and discussed raising kids and improving healthcare. “This evening, Vice President JD Vance and Sen.-elect Abdul El-Sayed had a polite conversation. They spo</description>
+      <pubDate>Tue, 01 Dec 2026 00:19:19 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/the-120/6250021-vance-el-sayed-senate-meeting/</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump administration warns of new ‘significant’ risks to US businesses in China</title>
+      <link>https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/</link>
+      <description>The Hill: The Trump administration on Monday warned U.S. companies doing business with China of a “significant deterioration” in the business landscape, citing a series of new regulations from China’s State Council. In a joint advisory, the State Department, the Department of Homeland Security and the Office </description>
+      <pubDate>Mon, 30 Nov 2026 23:56:10 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/</guid>
+    </item>
+    <item>
+      <title>[Chicago] Burglars Crash SUV Into Lakeview’s Redhot Ranch, Steal ATM</title>
+      <link>https://blockclubchicago.org/2026/11/30/burglars-crash-suv-into-lakeviews-redhot-ranch-steal-atm/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/11/IMG_3018-scaled.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The beloved hotdog and burger joint was able to reopen Sunda</description>
+      <pubDate>Mon, 30 Nov 2026 23:45:36 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/11/30/burglars-crash-suv-into-lakeviews-redhot-ranch-steal-atm/</guid>
+    </item>
+    <item>
+      <title>[Politics] Khanna stock trading scrutiny complicates 2028 prospects</title>
+      <link>https://thehill.com/homenews/campaign/6249639-khanna-nvidia-stock-scrutiny-2028-bid/</link>
+      <description>The Hill: Scrutiny on Rep. Ro Khanna (D-Calif.) over stock trading is threatening to complicate a 2028 White House run as the progressive publicly weighs a bid.&amp;#160; Allies launched an effort this month to “Run Ro” for the White House, and Khanna said over the weekend that there’s “of course” a lane for him </description>
+      <pubDate>Mon, 30 Nov 2026 23:33:39 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/campaign/6249639-khanna-nvidia-stock-scrutiny-2028-bid/</guid>
+    </item>
+    <item>
+      <title>[Politics] A White House Ally Could Soon Assume Watchdog Role</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html</link>
+      <description>NYT — Politics: If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.</description>
+      <pubDate>Mon, 30 Nov 2026 23:25:30 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html</guid>
+    </item>
+    <item>
+      <title>[Politics] What the Senate Rumble Between Schumer and Van Hollen Means for Democrats</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html</link>
+      <description>NYT — Politics: The fight over Chuck Schumer reflects a big divide in his party.</description>
+      <pubDate>Mon, 30 Nov 2026 23:19:23 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html</guid>
+    </item>
+    <item>
+      <title>[Chicago] Lou Malnati’s Is Coming To The Magnificent Mile</title>
+      <link>https://blockclubchicago.org/2026/11/30/lou-malnatis-is-coming-to-the-magnificent-mile/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;652&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2023/04/DeepDishCheesePull.jpg?fit=1024%2C652&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The pizza chain is planning to take over a long shuttered</description>
+      <pubDate>Mon, 30 Nov 2026 22:48:11 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/11/30/lou-malnatis-is-coming-to-the-magnificent-mile/</guid>
+    </item>
+    <item>
+      <title>[News / World] School buses, hazmats wouldn&#x27;t have to stop at many rail crossings under DOT plan</title>
+      <link>https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan</link>
+      <description>NPR News: The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.</description>
+      <pubDate>Mon, 30 Nov 2026 22:12:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan</guid>
+    </item>
+    <item>
+      <title>[News / World] Estonia&#x27;s border shutdown with Russia poses dilemma for families</title>
+      <link>https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.</description>
+      <pubDate>Mon, 30 Nov 2026 22:03:24 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] Creative Ways to Gift a Book</title>
+      <link>https://bookriot.com/creative-ways-to-gift-a-book-2/</link>
+      <description>Book Riot: Gifting a book? Try pairing it with a related experience, craft supplies, or decoration to make it even more exciting.</description>
+      <pubDate>Mon, 30 Nov 2026 22:03:00 +0000</pubDate>
+      <guid isPermaLink="true">https://bookriot.com/creative-ways-to-gift-a-book-2/</guid>
+    </item>
+    <item>
+      <title>[News / World] Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks</title>
+      <link>https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html</link>
+      <description>NYT — World: The general, Bassam al-Hassan, fled Syria after the regime of Bashar al-Assad collapsed, and he has also been tied to the 2012 disappearance of an American journalist.</description>
+      <pubDate>Mon, 30 Nov 2026 21:00:58 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Former Syrian general wanted for crimes against humanity arrested in Lebanon</title>
+      <link>https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice</link>
+      <description>NPR News: Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.</description>
+      <pubDate>Mon, 30 Nov 2026 20:46:16 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice</guid>
+    </item>
+    <item>
+      <title>[News / World] These identical twins are making history, with one replacing the other in Congress</title>
+      <link>https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins</link>
+      <description>NPR News: In January, Texas GOP Rep.-elect Trever Nehls will be sworn into the seat now held by his identical twin brother, Republican Rep. Troy Nehls.</description>
+      <pubDate>Mon, 30 Nov 2026 20:45:23 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins</guid>
+    </item>
+    <item>
+      <title>[News / World] Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon</title>
+      <link>https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html</link>
+      <description>NYT — World: The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.</description>
+      <pubDate>Mon, 30 Nov 2026 20:32:26 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html</guid>
+    </item>
+    <item>
+      <title>[Politics] For L.A. Mayor Karen Bass, Relief and a Few Regrets</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html</link>
+      <description>NYT — Politics: The outgoing mayor said in an interview that she knew her re-election bid would be an uphill fight. If she could redo the campaign, she would be more aggressive with her message, she said.</description>
+      <pubDate>Mon, 30 Nov 2026 20:32:16 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Anthropic has found a theoretical way to crack advanced encryption</title>
+      <link>https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption</link>
+      <description>NPR News: Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.</description>
+      <pubDate>Mon, 30 Nov 2026 20:10:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption</guid>
+    </item>
+    <item>
+      <title>[News / World] Machado issues ‘come home and help’ plea to Venezuela’s 8m expatriates</title>
+      <link>https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates</link>
+      <description>The Guardian — World: &lt;p&gt;Opposition leader sets out blueprint for her country’s future after returning from exile&lt;/p&gt;&lt;p&gt;Venezuela’s main opposition leader, María Corina Machado, called on millions of fellow citizens to return home as she launched her blueprint for the country’s future.&lt;/p&gt;&lt;p&gt;Nearly 8 million people – abo</description>
+      <pubDate>Mon, 30 Nov 2026 19:51:44 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] Luke Kennard wins pig named after his novel Black Bag in Wodehouse prize</title>
+      <link>https://www.theguardian.com/books/2026/nov/30/luke-kennard-wins-wodehouse-prize-comic-fiction-black-bag</link>
+      <description>The Guardian — Books: &lt;p&gt;The award for comic fiction went to Kennard’s satirical campus novel that was also shortlisted for the Booker prize&lt;/p&gt;&lt;p&gt;Luke Kennard has won the Bollinger Everyman Wodehouse prize for comic fiction for Black Bag, his satirical campus novel about a struggling actor who agrees to spend a universi</description>
+      <pubDate>Mon, 30 Nov 2026 19:45:02 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/books/2026/nov/30/luke-kennard-wins-wodehouse-prize-comic-fiction-black-bag</guid>
+    </item>
+    <item>
+      <title>[News / World] In Another Blow to Europe’s Left, Sweden Forms a Center-Right Government</title>
+      <link>https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html</link>
+      <description>NYT — World: A coalition of parties on the center left won more votes in the general elections in September, but disagreements doomed their chances of taking power.</description>
+      <pubDate>Mon, 30 Nov 2026 19:29:42 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html</guid>
+    </item>
+    <item>
+      <title>[News / World] What Spain&#x27;s election means for Europe</title>
+      <link>https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Spain&#x27;s is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.</description>
+      <pubDate>Mon, 30 Nov 2026 19:23:04 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] The Strange Story of How Britain’s Greatest Living Explorer Disappeared</title>
+      <link>https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html</link>
+      <description>NYT — World: Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.</description>
+      <pubDate>Mon, 30 Nov 2026 19:11:45 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html</guid>
+    </item>
+    <item>
+      <title>[News / World] New Israeli government is opportunity for reset, Unrwa chief tells BBC</title>
+      <link>https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.</description>
+      <pubDate>Mon, 30 Nov 2026 18:41:40 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Meta glasses thief gave himself away by recording his face, Canadian police say</title>
+      <link>https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada</link>
+      <description>The Guardian — World: &lt;p&gt;Police say they got a ‘clear view’ of a man who allegedly stole smart glasses after he recorded a video of his face&lt;/p&gt;&lt;p&gt;Police in Canada &lt;a href=&quot;https://www.facebook.com/SouthSimcoePolice&quot;&gt;say&lt;/a&gt; they got a “clear view” of a man whose ploy to swipe a pair of Meta smart glasses went wrong afte</description>
+      <pubDate>Mon, 30 Nov 2026 18:21:19 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada</guid>
+    </item>
+    <item>
+      <title>[News / World] Stripped of His Degree, a Presidential Hopeful Earns Another — From Prison</title>
+      <link>https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html</link>
+      <description>NYT — World: The Turkish government annulled the diploma of a former Istanbul mayor, barring him from challenging President Recep Tayyip Erdogan. So he got another.</description>
+      <pubDate>Mon, 30 Nov 2026 17:29:07 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Ex-president Duterte pleads not guilty as his crimes against humanity trial opens</title>
+      <link>https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.</description>
+      <pubDate>Mon, 30 Nov 2026 17:12:42 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Philosophy] “Simply a matter of not letting the student get away with anything, either stylistically or philosophically”</title>
+      <link>https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-stylistically-or-philosophically/</link>
+      <description>Daily Nous: &lt;p&gt;Perhaps now more than ever, it&amp;#8217;s a pleasure to read about writers discussing their craft. This post is actually about graduate advising, but it was [&amp;#8230;]&lt;/p&gt;
+&lt;p&gt;The post &lt;a href=&quot;https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-st</description>
+      <pubDate>Mon, 30 Nov 2026 17:11:58 +0000</pubDate>
+      <guid isPermaLink="true">https://dailynous.com/2026/11/30/simply-a-matter-of-not-letting-the-student-get-away-with-anything-either-stylistically-or-philosophically/</guid>
+    </item>
+    <item>
+      <title>[News / World] What does a Senate majority leader actually do anyway?</title>
+      <link>https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen</link>
+      <description>NPR News: As Senate Democrats continue to debate who&#x27;s best to lead them when they take control of the chamber in January, here&#x27;s a look at what that job actually entails.</description>
+      <pubDate>Mon, 30 Nov 2026 17:00:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen</guid>
+    </item>
     <item>
       <title>[Politics] Unions Put Health Care Atop Wish List for Democrats in Congress</title>
       <link>https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html</link>
       <description>NYT — Politics: Labor leaders want lawmakers they helped get elected to focus on health care cuts and costs that are eating into wages.</description>
-      <pubDate>Mon, 30 Nov 2026 14:59:36 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 16:49:17 +0000</pubDate>
       <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/business/economy/unions-midterms-health-care.html</guid>
     </item>
     <item>
-      <title>[Politics] Trump says he’s ‘working hard’ on legislation to bolster US TV, film production</title>
-      <link>https://thehill.com/homenews/6248387-trump-film-industry-revitalization-act/</link>
-      <description>The Hill: President Trump said late Sunday that he&amp;#8217;s “working hard” on legislation that would aim to increase the film industry’s presence in the U.S. “Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs,” he wrote on </description>
-      <pubDate>Mon, 30 Nov 2026 14:54:04 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/6248387-trump-film-industry-revitalization-act/</guid>
+      <title>[Books &amp; Literature] Five of the best music books of 2026</title>
+      <link>https://www.theguardian.com/books/2026/nov/30/five-of-the-best-music-books-of-2026</link>
+      <description>The Guardian — Books: &lt;p&gt;A history of Black indie, metal and punk; a musical celebration of Sheffield; and a moving portrait of George Michael&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;a href=&quot;https://www.guardianbookshop.com/even-the-good-girls-will-cry-9781805461012/?utm_source=theguardian&amp;amp;utm_medium=referral&amp;amp;utm_campaign=article&amp;amp;utm</description>
+      <pubDate>Mon, 30 Nov 2026 16:48:32 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/books/2026/nov/30/five-of-the-best-music-books-of-2026</guid>
     </item>
     <item>
-      <title>[News / World] Bulgaria opens attempted murder probe over football violence in Marseille</title>
-      <link>https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss</link>
-      <description>Al Jazeera: A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.</description>
-      <pubDate>Mon, 30 Nov 2026 14:50:50 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss</guid>
+      <title>[Politics] Trump Family’s Ties to Nvidia Draw Questions and Criticism</title>
+      <link>https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html</link>
+      <description>NYT — Politics: The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.</description>
+      <pubDate>Mon, 30 Nov 2026 16:00:23 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html</guid>
     </item>
     <item>
-      <title>[Politics] Watch live: Melania Trump hosts foster children, military families at White House</title>
-      <link>https://thehill.com/homenews/administration/6248176-watch-live-melania-trump-foster-children-white-house-holiday-event/</link>
-      <description>The Hill: First lady Melania Trump will welcome children from foster care and military families to the White House on Monday as the holiday season gets underway. The celebration, set to take place in the East Room, follows the unveiling of this year&amp;#8217;s White House Christmas decorations. The theme, “Ameri</description>
-      <pubDate>Mon, 30 Nov 2026 14:50:47 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/administration/6248176-watch-live-melania-trump-foster-children-white-house-holiday-event/</guid>
+      <title>[News / World] Prabowo alleges Indonesia&#x27;s former police chief wanted to kill him in a treason plot</title>
+      <link>https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot</link>
+      <description>NPR News: In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.</description>
+      <pubDate>Mon, 30 Nov 2026 15:52:50 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot</guid>
     </item>
     <item>
-      <title>[Politics] House Republican: Trump’s Huang intervention a ‘national security risk’</title>
-      <link>https://thehill.com/homenews/house/6248055-michael-mccaul-donald-trump-jensen-huang-nvidia-comeback-national-security/</link>
-      <description>The Hill: Rep. Michael McCaul (R-Texas) on Sunday said President Trump&amp;#8217;s intervention to reinstate Jensen Huang as Nvidia&amp;#8217;s CEO posed a &amp;#8220;national security risk,&amp;#8221; after the tech leader briefly stepped down after his affair with an alleged Chinese spy was disclosed. &amp;#8220;I would not ha</description>
-      <pubDate>Mon, 30 Nov 2026 14:46:35 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/house/6248055-michael-mccaul-donald-trump-jensen-huang-nvidia-comeback-national-security/</guid>
+      <title>[History] What was the biggest fashion disaster in history? 8 experts weigh in</title>
+      <link>https://www.historyextra.com/membership/what-was-the-biggest-fashion-disaster-in-history-8-experts-weigh-in/</link>
+      <description>HistoryExtra: Our team of historians, broadcasters and authors pick out the past’s greatest sartorial missteps</description>
+      <pubDate>Mon, 30 Nov 2026 15:25:47 +0000</pubDate>
+      <guid isPermaLink="true">https://www.historyextra.com/membership/what-was-the-biggest-fashion-disaster-in-history-8-experts-weigh-in/</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] UK government plans to make National Year of Reading a permanent ‘National Reading Movement’</title>
+      <link>https://www.theguardian.com/books/2026/nov/30/uk-government-plans-to-make-national-year-of-reading-a-permanent-project</link>
+      <description>The Guardian — Books: &lt;p&gt;The extended initiative will receive new funding to improve children’s reading pleasure and literacy levels&lt;/p&gt;&lt;p&gt;The National Year of Reading will become a permanent “National Reading Movement”, the government has announced, as ministers try to turn a one-year campaign into a lasting change in c</description>
+      <pubDate>Mon, 30 Nov 2026 15:10:55 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/books/2026/nov/30/uk-government-plans-to-make-national-year-of-reading-a-permanent-project</guid>
+    </item>
+    <item>
+      <title>[History] This knight lost his hand in battle. What happened next will shock you</title>
+      <link>https://www.historyextra.com/period/medieval/gotz-von-berlichingen-bionic-knight/</link>
+      <description>HistoryExtra: After losing his right hand to cannon fire, Götz von Berlichingen feared he would never fight again – but technological innovation allowed him to return to the battlefield</description>
+      <pubDate>Mon, 30 Nov 2026 14:50:11 +0000</pubDate>
+      <guid isPermaLink="true">https://www.historyextra.com/period/medieval/gotz-von-berlichingen-bionic-knight/</guid>
     </item>
     <item>
       <title>[Chicago] 3 Little Pigs Has New Home In Old Post Office Food Hall</title>
       <link>https://blockclubchicago.org/2026/11/30/mon-3-little-pigs-has-new-home-in-old-post-office-food-hall/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;Chef Henry Cai of 3 Little Pigs takes a bite of the “Pocket donuts,” made with King’s Hawaiian bread, at the cafeteria in Malcolm X College, 1900 W. Jackson Blvd. in Near West Side on March 19, 2026.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; </description>
+      <description>Block Club Chicago: Henry Cai’s new flagship location at From Here On features customer favorites like his triple-pork fried rice, salt-and-pepper fried chicken sandwich and Pocket Donuts.</description>
       <pubDate>Mon, 30 Nov 2026 14:45:59 +0000</pubDate>
       <guid isPermaLink="true">https://blockclubchicago.org/2026/11/30/mon-3-little-pigs-has-new-home-in-old-post-office-food-hall/</guid>
-    </item>
-    <item>
-      <title>[Politics] Trump says Israel should form government before new strikes on Iran: Axios</title>
-      <link>https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/</link>
-      <description>The Hill: President Trump said he doesn’t think Israel should launch new strikes against Iran until it has a stable government with a clear mandate, in an interview with Axios on Sunday evening.&amp;#160; Opponents of Israeli Prime Minister Benjamin Netanyahu have warned the care-taker prime minister against laun</description>
-      <pubDate>Mon, 30 Nov 2026 14:44:55 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/policy/international/6248353-trump-warns-netanyahu-iran-strikes/</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] Awfully Glam: Elizabeth Jane Howard and the Cazalet Chronicles</title>
@@ -62,39 +434,11 @@
       <guid isPermaLink="true">https://www.theparisreview.org/blog/2026/11/30/cazalet-chronicles-elizabeth-jane-howard-jia-tolentino/</guid>
     </item>
     <item>
-      <title>[Politics] Congress must Ignore memes and ask tough questions of Jensen Huang</title>
-      <link>https://thehill.com/opinion/national-security/6246437-jensen-huang-testimony-chip-sales/</link>
-      <description>The Hill: Congressional committees are scheduled to testify Jensen Huang regarding allegations of espionage and the potential compromise of national security through semiconductor exports to China.</description>
-      <pubDate>Mon, 30 Nov 2026 14:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/opinion/national-security/6246437-jensen-huang-testimony-chip-sales/</guid>
-    </item>
-    <item>
-      <title>[News / World] Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</link>
-      <description>NYT — World: Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.</description>
-      <pubDate>Mon, 30 Nov 2026 14:29:09 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html</guid>
-    </item>
-    <item>
       <title>[Chicago] Meet The Student Eating His Way Through Every Restaurant In Chicago’s Chinatown</title>
       <link>https://blockclubchicago.org/2026/11/30/meet-the-student-eating-his-way-through-every-restaurant-in-chicagos-chinatown/</link>
       <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;Jonas Lieu dines at Go 4 Food, 212 W. 23rd St., on Nov. 6, 2026 during his attempt to dine at every restaurant in Chinatown.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/11/110626</description>
       <pubDate>Mon, 30 Nov 2026 14:21:00 +0000</pubDate>
       <guid isPermaLink="true">https://blockclubchicago.org/2026/11/30/meet-the-student-eating-his-way-through-every-restaurant-in-chicagos-chinatown/</guid>
-    </item>
-    <item>
-      <title>[Politics] Vance joins Trump for rare round of golf together in Florida</title>
-      <link>https://thehill.com/homenews/administration/6248180-vance-iran-war-comments/</link>
-      <description>The Hill: Vice President Vance and President Trump shared a rare round of golf with each other over the weekend in Florida. The vice president and president spent Sunday morning playing a round of golf at Trump International Golf Club in West Palm Beach, Fla., The Associated Press reported. The president told</description>
-      <pubDate>Mon, 30 Nov 2026 14:18:49 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/administration/6248180-vance-iran-war-comments/</guid>
-    </item>
-    <item>
-      <title>[News / World] Held Back on Gaza Deal, Trump Convenes Board of Peace</title>
-      <link>https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html</link>
-      <description>NYT — World: President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.</description>
-      <pubDate>Mon, 30 Nov 2026 14:17:37 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html</guid>
     </item>
     <item>
       <title>[Chicago] Chicago Park District Scraps Board Approval Requirement For Large-Scale Fests And Events</title>
@@ -104,34 +448,6 @@
       <guid isPermaLink="true">https://blockclubchicago.org/2026/11/30/chicago-park-district-scraps-board-approval-requirement-for-large-scale-fests-and-events/</guid>
     </item>
     <item>
-      <title>[News / World] French Former President Loses Appeal in Graft Case</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html</link>
-      <description>NYT — World: Nicolas Sarkozy was found guilty of conspiring to seek funding for his 2007 presidential campaign from the government of Col. Muammar el-Qaddafi in Libya.</description>
-      <pubDate>Mon, 30 Nov 2026 14:04:31 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html</guid>
-    </item>
-    <item>
-      <title>[News / World] Spain&#x27;s right wing heads for power as Sánchez resigns as Socialist Party leader</title>
-      <link>https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Alberto Núñez Feijóo&#x27;s People&#x27;s Party can command a majority in Spain if it works with the anti-immigration Vox.</description>
-      <pubDate>Mon, 30 Nov 2026 14:00:16 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[Politics] ‘Punishment worse than death’ — the torturous reality of lethal injection</title>
-      <link>https://thehill.com/opinion/criminal-justice/6243621-death-penalty-cruel-unusual-punishments/</link>
-      <description>The Hill: Before the American Revolution, colonial governments responded to serious crimes by letting loose a terrifying fury, making sure that offenders suffered in gruesome ways. It is now up to the American people to say we are better than that, and to demand an end to capital punishment.</description>
-      <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/opinion/criminal-justice/6243621-death-penalty-cruel-unusual-punishments/</guid>
-    </item>
-    <item>
-      <title>[Politics] Melania Trump unveils White House holiday theme: See the photos</title>
-      <link>https://thehill.com/blogs/in-the-know/6248129-white-house-america-bloom-decor/</link>
-      <description>The Hill: The holidays are in full bloom at the White House, with this year&amp;#8217;s theme drawing inspiration from the garden, along with a few high-tech touches. &amp;#8220;America in Bloom,&amp;#8221; the theme of this year&amp;#8217;s holiday decor, is a &amp;#8220;highly detailed Christmas immersive experience&amp;#8221; tha</description>
-      <pubDate>Mon, 30 Nov 2026 14:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/blogs/in-the-know/6248129-white-house-america-bloom-decor/</guid>
-    </item>
-    <item>
       <title>[Books &amp; Literature] Book Riot’s Deals of the Day for November 30, 2026</title>
       <link>https://bookriot.com/book-riots-deals-of-the-day-for-november-30-2026/</link>
       <description>Book Riot: Among today&#x27;s book deals are one of the buzziest titles of 2026, killer dishes, the gritty underworld of art and wealth, and more.</description>
@@ -139,81 +455,11 @@
       <guid isPermaLink="true">https://bookriot.com/book-riots-deals-of-the-day-for-november-30-2026/</guid>
     </item>
     <item>
-      <title>[News / World] Who is Santiago Abascal, Vox leader who holds the key to Spain’s government</title>
-      <link>https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss</link>
-      <description>Al Jazeera: Abascal espouses an &amp;#039;ethnic, exclusionary vision&amp;#039; of Spain directed at both internal and external enemies.</description>
-      <pubDate>Mon, 30 Nov 2026 13:57:58 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html</link>
-      <description>NYT — World: The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.</description>
-      <pubDate>Mon, 30 Nov 2026 13:55:29 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html</guid>
-    </item>
-    <item>
-      <title>[Chicago] More Than 85 Percent Of Chicago’s Midterm Voters Cast Ballots For City’s 1st Fully Elected School Board</title>
+      <title>[Chicago] More Than 85 Percent Of Midterm Voters Cast Ballots For City’s 1st Fully Elected School Board</title>
       <link>https://blockclubchicago.org/2026/11/30/more-than-85-percent-of-chicagos-midterm-voters-cast-ballots-for-citys-1st-fully-elected-school-board/</link>
       <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;Chicagoans cast their votes at John Hays School in Austin on Election Day on Nov. 3, 2026.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/11/110326-Election-Day-Colin-Boyle-3314.jpg</description>
       <pubDate>Mon, 30 Nov 2026 13:53:11 +0000</pubDate>
       <guid isPermaLink="true">https://blockclubchicago.org/2026/11/30/more-than-85-percent-of-chicagos-midterm-voters-cast-ballots-for-citys-1st-fully-elected-school-board/</guid>
-    </item>
-    <item>
-      <title>[News / World] Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final</title>
-      <link>https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss</link>
-      <description>Al Jazeera: Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters.</description>
-      <pubDate>Mon, 30 Nov 2026 13:44:06 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] The Supreme Court case that could change America&#x27;s gun laws</title>
-      <link>https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws</link>
-      <description>NPR News: The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.</description>
-      <pubDate>Mon, 30 Nov 2026 13:38:52 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws</guid>
-    </item>
-    <item>
-      <title>[News / World] Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?</title>
-      <link>https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss</link>
-      <description>Al Jazeera: The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.</description>
-      <pubDate>Mon, 30 Nov 2026 13:33:30 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] French court rejects Sarkozy’s appeal in Libya financing case</title>
-      <link>https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss</link>
-      <description>Al Jazeera: Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.</description>
-      <pubDate>Mon, 30 Nov 2026 13:32:07 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Israel clears ‘stabilisation’ force to enter Gaza: What happens next?</title>
-      <link>https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss</link>
-      <description>Al Jazeera: Israel insists new force has mandate to disarm Hamas, but experts point to Israel&amp;#039;s continued violations of &amp;#039;ceasefire&amp;#039;.</description>
-      <pubDate>Mon, 30 Nov 2026 13:22:22 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Ex-Philippine President Duterte pleads not guilty in ICC trial</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/11/30/ex-philippine-president-duterte-pleads-not-guilty-in-icc-trial?traffic_source=rss</link>
-      <description>Al Jazeera: Former Philippine President Rodrigo Duterte has pleaded not guilty to three counts of murder or attempted murder.</description>
-      <pubDate>Mon, 30 Nov 2026 13:10:52 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/11/30/ex-philippine-president-duterte-pleads-not-guilty-in-icc-trial?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Pedro Sanchez quits as Spain’s Socialist Party leader</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss</link>
-      <description>Al Jazeera: Spain’s outgoing Prime Minister Pedro Sanchez has resigned as leader of the Socialist Party after their election defeat.</description>
-      <pubDate>Mon, 30 Nov 2026 13:10:03 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] French Politician Convicted of Glorifying Terrorism in Social Media Post</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html</link>
-      <description>NYT — World: Rima Hassan, a far-left member of the European Parliament and a staunch advocate of Palestinian rights, posted a message that quoted a perpetrator of a 1972 massacre in Israel.</description>
-      <pubDate>Mon, 30 Nov 2026 13:07:47 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/france-rima-hassan.html</guid>
     </item>
     <item>
       <title>[Chicago] Percussionists Hamid Drake and Michael Zerang welcome all to celebrate the winter solstice</title>
@@ -221,41 +467,6 @@
       <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;a black and white man pose together with the chicago skyline in the background&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;576&quot; src=&quot;https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/11/Winter-Solstice-Concerts_Hamid-Drake-Michael-Zerang-D</description>
       <pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://chicagoreader.com/music/concert-preview/hamid-drake-michael-zerang-winter-solstice-2026/</guid>
-    </item>
-    <item>
-      <title>[News / World] Ghana limits bank withdrawals over cyber-attack targeting financial system</title>
-      <link>https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The move follows days of disruption to digital payments through banks and payment platforms.</description>
-      <pubDate>Mon, 30 Nov 2026 12:45:13 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.</title>
-      <link>https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy</link>
-      <description>NPR News: The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.</description>
-      <pubDate>Mon, 30 Nov 2026 12:29:59 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy</guid>
-    </item>
-    <item>
-      <title>[News / World] Spain&#x27;s conservative party wins election. And, Congress has 2 weeks to avoid shutdown</title>
-      <link>https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping</link>
-      <description>NPR News: Spain&#x27;s current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.</description>
-      <pubDate>Mon, 30 Nov 2026 12:20:11 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping</guid>
-    </item>
-    <item>
-      <title>[News / World] Pregnant inmate who took police vehicle recaptured in New Mexico</title>
-      <link>https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.</description>
-      <pubDate>Mon, 30 Nov 2026 12:15:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Russian tourist killed in South Africa hippo attack</title>
-      <link>https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The woman&#x27;s husband witnessed the attack but he was unharmed, an official tells the BBC.</description>
-      <pubDate>Mon, 30 Nov 2026 12:09:09 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&amp;at_campaign=rss</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] Five of the best translated fiction of 2026</title>
@@ -285,13 +496,6 @@
       <description>Literary Hub: What Eastern storytelling and Carl Jung can teach us about crafting characters. &amp;#124; Lit Hub Craft November’s best book covers are bold and dreamy works of art. &amp;#124; Lit Hub Design On the barbarism of “chasin’ fur” and the fight</description>
       <pubDate>Mon, 30 Nov 2026 11:30:33 +0000</pubDate>
       <guid isPermaLink="true">https://lithub.com/lit-hub-daily-november-30-2026/</guid>
-    </item>
-    <item>
-      <title>[News / World] Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon</title>
-      <link>https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html</link>
-      <description>NYT — World: The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.</description>
-      <pubDate>Mon, 30 Nov 2026 11:12:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] What’s Your Favorite Book You Read for the 2026 Read Harder Challenge?</title>
@@ -343,46 +547,11 @@
       <guid isPermaLink="true">https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation</guid>
     </item>
     <item>
-      <title>[News / World] More than 100 aftershocks so far recorded after Los Angeles earthquake</title>
-      <link>https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Expert suggest the follow-up quakes after Saturday&#x27;s tremors could last a week or two, while weakening over time.</description>
-      <pubDate>Mon, 30 Nov 2026 10:37:42 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
       <title>[Books &amp; Literature] 📚 Let the bookworm decide</title>
       <link>https://bookriot.com/let-the-bookworm-decide/</link>
       <description>Book Riot: Gifting season&#x27;s upon us</description>
       <pubDate>Mon, 30 Nov 2026 10:30:00 +0000</pubDate>
       <guid isPermaLink="true">https://bookriot.com/let-the-bookworm-decide/</guid>
-    </item>
-    <item>
-      <title>[News / World] Modi revives bill to dramatically redraw India&#x27;s political map</title>
-      <link>https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The government has tabled a revised bill to increase the number of seats in parliament and redraw India&#x27;s electoral map.</description>
-      <pubDate>Mon, 30 Nov 2026 10:07:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[Politics] Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.</title>
-      <link>https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html</link>
-      <description>NYT — Politics: The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.</description>
-      <pubDate>Mon, 30 Nov 2026 10:04:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Trump Family’s Ties to Nvidia Draw Questions and Criticism</title>
-      <link>https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html</link>
-      <description>NYT — Politics: The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.</description>
-      <pubDate>Mon, 30 Nov 2026 10:04:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html</guid>
-    </item>
-    <item>
-      <title>[News / World] The Strange Story of How Britain’s Greatest Living Explorer Disappeared</title>
-      <link>https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html</link>
-      <description>NYT — World: Unable to reach Ranulph Fiennes, 82, for almost two years, some of his oldest friends decided to speak out.</description>
-      <pubDate>Mon, 30 Nov 2026 10:04:01 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html</guid>
     </item>
     <item>
       <title>[News / World] Are We Closer Than We Think to World War III?</title>
@@ -392,61 +561,12 @@
       <guid isPermaLink="true">https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html</guid>
     </item>
     <item>
-      <title>[News / World] Democrats won big in Texas. Could they loosen the state&#x27;s strict bans on abortion?</title>
-      <link>https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson</link>
-      <description>NPR News: Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things</description>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson</guid>
-    </item>
-    <item>
-      <title>[News / World] A simple sleep hack could improve your health</title>
-      <link>https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health</link>
-      <description>NPR News: A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.</description>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health</guid>
-    </item>
-    <item>
-      <title>[News / World] Who will clean up when AI data centers become obsolete?</title>
-      <link>https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt</link>
-      <description>NPR News: Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.</description>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt</guid>
-    </item>
-    <item>
-      <title>[News / World] Can Duterte&#x27;s &#x27;drug war&#x27; trial restore faith in international justice?</title>
-      <link>https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice</link>
-      <description>NPR News: Former Philippine President Rodrigo Duterte&#x27;s trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.</description>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] Must-Read Sapphic Fantasy Adventure Books</title>
-      <link>https://bookriot.com/sapphic-fantasy-adventure-books/</link>
-      <description>Book Riot: Everina Maxwell, author of Call Me Traitor, a &quot;winter soldier story with lesbian wizards,&quot; recommends sapphic fantasy adventure books.</description>
-      <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bookriot.com/sapphic-fantasy-adventure-books/</guid>
-    </item>
-    <item>
       <title>[Philosophy] Online Philosophy Resources Weekly Update</title>
       <link>https://dailynous.com/2026/11/30/online-philosophy-resources-weekly-update-450/</link>
       <description>Daily Nous: &lt;p&gt;New and revised entries at online philosophy resources, new reviews of philosophy books, new podcast episodes, recently published open access philosophy books, and more… . [&amp;#8230;]&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://dailynous.com/2026/11/30/online-philosophy-resources-weekly-update-450/&quot;&gt;Online Ph</description>
       <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://dailynous.com/2026/11/30/online-philosophy-resources-weekly-update-450/</guid>
-    </item>
-    <item>
-      <title>[News / World] Kim Jong Un to visit China, says state media</title>
-      <link>https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: This trip would mark Kim&#x27;s second meeting with Xi this year, following Xi&#x27;s visit to Pyongyang in June.</description>
-      <pubDate>Mon, 30 Nov 2026 09:53:36 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Morning news brief</title>
-      <link>https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief</link>
-      <description>NPR News: Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain&#x27;s conservative party wins election, holiday spending expected to break records.</description>
-      <pubDate>Mon, 30 Nov 2026 09:39:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] Peter Bogdanovich on Why He Shot “The Last Picture Show” in Black and White</title>
@@ -505,13 +625,6 @@
       <guid isPermaLink="true">https://www.historyextra.com/membership/daily-history-trivia-quiz/</guid>
     </item>
     <item>
-      <title>[News / World] Chile arrests 14 French athletes for allegedly desecrating archaeological site</title>
-      <link>https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.</description>
-      <pubDate>Mon, 30 Nov 2026 06:29:34 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
       <title>[News / World] Civilians reportedly killed in wave of covert UAE-US strikes in Somalia</title>
       <link>https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state</link>
       <description>The Guardian — World: &lt;p&gt;Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people&lt;/p&gt;&lt;p&gt;The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “&lt;a href=&quot;https://ww</description>
@@ -526,7 +639,7 @@
       <guid isPermaLink="true">https://blockclubchicago.org/2026/11/29/over-25000-raised-for-tasa-coffee-shop-workers-after-stores-closure-over-ice-allegations/</guid>
     </item>
     <item>
-      <title>[Chicago] Chicago Could See Its Latest First Snowfall Ever With Warm Start To December: ‘As Rare As It Gets’</title>
+      <title>[Chicago] Chicago Could See Its Latest 1st Snowfall Ever With Warm Start To December: ‘As Rare As It Gets’</title>
       <link>https://blockclubchicago.org/2026/11/29/chicago-could-see-its-latest-first-snowfall-ever-with-mild-start-to-december-as-rare-as-it-gets/</link>
       <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;People enjoy the unseasonably warm weather and sunshine along the 606 Trail in Logan Square on Feb. 26, 2024.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2024/02/022624-Unseasonably-W</description>
       <pubDate>Sun, 29 Nov 2026 20:02:29 +0000</pubDate>
@@ -540,46 +653,11 @@
       <guid isPermaLink="true">https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders</guid>
     </item>
     <item>
-      <title>[Chicago] No Adverse Effects From Iowa Lead Detonation Reported</title>
-      <link>https://blockclubchicago.org/2026/11/29/no-adverse-effects-from-iowa-lead-detonation-reported/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/11/AP26329549129026-scaled.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;Wind patterns were forecast to keep any lead particl</description>
-      <pubDate>Sun, 29 Nov 2026 17:48:24 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/11/29/no-adverse-effects-from-iowa-lead-detonation-reported/</guid>
-    </item>
-    <item>
-      <title>[Politics] Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout</title>
-      <link>https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html</link>
-      <description>NYT — Politics: A fight is escalating over the direction of the political movement that President Trump started.</description>
-      <pubDate>Sun, 29 Nov 2026 17:09:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html</guid>
-    </item>
-    <item>
-      <title>[Chicago] Chicago’s Winter Overnight Parking Ban Starts Tuesday. Here’s What To Know</title>
-      <link>https://blockclubchicago.org/2026/11/29/chicagos-winter-overnight-parking-ban-starts-tuesday-heres-what-to-know/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;681&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2021/12/120121-Winter-Parking-Ban-Towing-Colin-Boyle-2148.jpg?fit=1024%2C681&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The annual parking ban aff</description>
-      <pubDate>Sun, 29 Nov 2026 17:01:34 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/11/29/chicagos-winter-overnight-parking-ban-starts-tuesday-heres-what-to-know/</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] Tom Gauld on the 2026 Booker prize – cartoon</title>
-      <link>https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon</link>
-      <description>The Guardian — Books: &lt;p&gt; &lt;/p&gt; &lt;a href=&quot;https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon&quot;&gt;Continue reading...&lt;/a&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 16:00:13 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/books/picture/2026/nov/29/tom-gauld-on-the-2026-booker-prize-cartoon</guid>
-    </item>
-    <item>
       <title>[History] Punching Nazis, borrowed brogues and an unusual sausage: 5 astonishing tales of WW2 survival</title>
       <link>https://www.historyextra.com/membership/punching-nazis-borrowed-brogues-and-an-unusual-sausage-5-astonishing-tales-of-ww2-survival/</link>
       <description>HistoryExtra: As Italy descended into chaos in late 1943, thousands of Allied prisoners-of-war made a daring dash for freedom. But in their way stood crippling hunger, icy rivers and menacing SS soldiers. Karen Farrington tells five of the escapees’ stories</description>
       <pubDate>Sun, 29 Nov 2026 15:30:45 +0000</pubDate>
       <guid isPermaLink="true">https://www.historyextra.com/membership/punching-nazis-borrowed-brogues-and-an-unusual-sausage-5-astonishing-tales-of-ww2-survival/</guid>
-    </item>
-    <item>
-      <title>[News / World] Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island</title>
-      <link>https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds</link>
-      <description>The Guardian — World: &lt;p&gt;Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster&lt;/p&gt;&lt;p&gt;The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a smal</description>
-      <pubDate>Sun, 29 Nov 2026 15:00:12 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] Are we in the middle of a crisis of relational intelligence?</title>
@@ -596,27 +674,6 @@
       <guid isPermaLink="true">https://www.historyextra.com/membership/the-cia-spent-millions-training-a-cat-to-be-a-spy-and-this-is-what-happened-next/</guid>
     </item>
     <item>
-      <title>[Politics] History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be</title>
-      <link>https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html</link>
-      <description>NYT — Politics: The picturesque Telephone Hill in Alaska’s capital captured what people “thought Alaska would be.” But a city facing an affordable housing shortage wants the real estate for apartments.</description>
-      <pubDate>Sun, 29 Nov 2026 10:01:04 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html</guid>
-    </item>
-    <item>
-      <title>[News / World] Rivers overflow in Peru and Ecuador as powerful El Niño drenches region</title>
-      <link>https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region</link>
-      <description>The Guardian — World: &lt;p&gt;Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain&lt;/p&gt;&lt;p&gt;Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.&lt;/p</description>
-      <pubDate>Sat, 28 Nov 2026 21:47:53 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region</guid>
-    </item>
-    <item>
-      <title>[News / World] Costa Rica bars UN rapporteur on Palestinian territories from entering the country</title>
-      <link>https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories</link>
-      <description>The Guardian — World: &lt;p&gt;Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’&lt;/p&gt;&lt;p&gt;Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.&lt;/p&gt;&lt;p&gt;</description>
-      <pubDate>Sat, 28 Nov 2026 18:44:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories</guid>
-    </item>
-    <item>
       <title>[History] Panamanians in Chicago</title>
       <link>https://www.chicagohistory.org/panamanians-in-chicago/</link>
       <description>Chicago History Museum Blog: &lt;p&gt;In this blog post, Elena Gonzales, CHM curator of civic engagement and social justice and lead curator of Aquí en Chicago, hosts Raiza Erlenbaugh, a master&amp;#8217;s student at University of &amp;#8230; &lt;a href=&quot;https://www.chicagohistory.org/panamanians-in-chicago/&quot;&gt;Learn More&lt;/a&gt;&lt;/p&gt;
@@ -625,39 +682,11 @@
       <guid isPermaLink="true">https://www.chicagohistory.org/panamanians-in-chicago/</guid>
     </item>
     <item>
-      <title>[Politics] Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps</title>
-      <link>https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html</link>
-      <description>NYT — Politics: Republicans said the cuts, part of their domestic policy bill, would root out fraud and push adults to work. But two million children have lost benefits.</description>
-      <pubDate>Sat, 28 Nov 2026 10:02:18 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html</guid>
-    </item>
-    <item>
-      <title>[Politics] This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish</title>
-      <link>https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html</link>
-      <description>NYT — Politics: What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?</description>
-      <pubDate>Sat, 28 Nov 2026 10:02:01 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html</guid>
-    </item>
-    <item>
       <title>[Books &amp; Literature] Sly, subversive and surprisingly modern: why Agatha Christie is still making a killing</title>
       <link>https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing</link>
       <description>The Guardian — Books: &lt;p&gt;A century after her mysterious 11-day disappearance, the Queen of Crime is everywhere. With an exhibition at the British Library, a new Miss Marple novel and a hot young Poirot hitting the screen, how did the novelist become such big business?&lt;/p&gt;&lt;p&gt;On the evening of 4&amp;nbsp;December 1926, Teresa </description>
       <pubDate>Sat, 28 Nov 2026 09:00:35 +0000</pubDate>
       <guid isPermaLink="true">https://www.theguardian.com/books/2026/nov/28/sly-subversive-and-surprisingly-modern-why-agatha-christie-is-still-making-a-killing</guid>
-    </item>
-    <item>
-      <title>[Politics] Trump’s Embrace of Xi and Huang Stuns China Critics in Washington</title>
-      <link>https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html</link>
-      <description>NYT — Politics: Warnings from hard-liners have grown more urgent amid what some call a winner-take-all race for A.I. dominance.</description>
-      <pubDate>Sat, 28 Nov 2026 05:19:37 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/us/politics/trump-china-critics-nvidia.html</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] Schools in England must set aside time for pupils to read for pleasure</title>
-      <link>https://www.theguardian.com/education/2026/nov/27/schools-in-england-must-set-aside-time-for-pupils-to-read-for-pleasure</link>
-      <description>The Guardian — Books: &lt;p&gt;Education secretary expected to announce measures as part of proposed reforms to national curriculum&lt;/p&gt;&lt;p&gt;Schools in England will have to allocate time for children to read for pleasure as part of Labour’s proposed reforms of the national curriculum.&lt;/p&gt;&lt;p&gt;The education secretary, Lucy Powell, i</description>
-      <pubDate>Fri, 27 Nov 2026 23:34:55 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/education/2026/nov/27/schools-in-england-must-set-aside-time-for-pupils-to-read-for-pleasure</guid>
     </item>
     <item>
       <title>[History] These ancient goddesses were obsessed with sex and war. Here&#x27;s why</title>
@@ -681,34 +710,5 @@
 &lt;p&gt;The post &lt;a href=&quot;https://dailynous.com/2026/11/27/kukla-to-leibniz-university-hannover/&quot;&gt;Kukla to Leibniz Universi</description>
       <pubDate>Fri, 27 Nov 2026 13:58:41 +0000</pubDate>
       <guid isPermaLink="true">https://dailynous.com/2026/11/27/kukla-to-leibniz-university-hannover/</guid>
-    </item>
-    <item>
-      <title>[Philosophy] The SEP: from Two Files to the “Preëminent Reference Work of Philosophy”</title>
-      <link>https://dailynous.com/2026/11/27/the-sep-from-two-files-to-the-preeminent-reference-work-of-philosophy/</link>
-      <description>Daily Nous: &lt;p&gt;The Stanford Encyclopedia of Philosophy (SEP) gets its own profile in The New Yorker today. . The profile&amp;#8216;s author, Sheon Han, writes about how he &amp;#8220;laughed [&amp;#8230;]&lt;/p&gt;
-&lt;p&gt;The post &lt;a href=&quot;https://dailynous.com/2026/11/27/the-sep-from-two-files-to-the-preeminent-reference-work-of-ph</description>
-      <pubDate>Fri, 27 Nov 2026 13:24:04 +0000</pubDate>
-      <guid isPermaLink="true">https://dailynous.com/2026/11/27/the-sep-from-two-files-to-the-preeminent-reference-work-of-philosophy/</guid>
-    </item>
-    <item>
-      <title>[Philosophy] The energy of thought</title>
-      <link>https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something</link>
-      <description>Aeon: &lt;p&gt;&lt;img alt=&quot;A person in a green coat looking at a ceiling installation in a modern, minimalist room with frosted glass walls.&quot; src=&quot;https://images.aeonmedia.co/images/c26f206d-2e06-4e5b-8156-0d964a42cffc/essay-main-gettyimages-2247445825.jpg?width=1200&amp;amp;quality=75&amp;amp;format=auto&quot; /&gt;&lt;/p&gt;&lt;p&gt;We ha</description>
-      <pubDate>Fri, 27 Nov 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something</guid>
-    </item>
-    <item>
-      <title>[History] What happened to King Harold&#x27;s children after the battle of Hastings?</title>
-      <link>https://www.historyextra.com/membership/harold-godwinson-children-after-hastings-battle-what-happened/</link>
-      <description>HistoryExtra: William the Conqueror had conquered and launched a new era in England under the Normans, but he had to keep an eye on the heirs of his fallen foe</description>
-      <pubDate>Fri, 27 Nov 2026 10:45:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.historyextra.com/membership/harold-godwinson-children-after-hastings-battle-what-happened/</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] ‘I am scared’: Careless People author Sarah Wynn-Williams on living under a gag order - and why it’s time to speak out against big tech</title>
-      <link>https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours</link>
-      <description>The Guardian — Books: &lt;p&gt;Since writing her bestselling exposé, the former employee&lt;em&gt; &lt;/em&gt;has been forbidden from speaking publicly about Meta. In an exclusive extract from her Orwell lecture, she talks about corporate lawfare, and the growing backlash against NDAs  &lt;/p&gt;&lt;p&gt;George Orwell understood that what is missing </description>
-      <pubDate>Fri, 27 Nov 2026 10:00:01 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/books/2026/nov/27/careless-people-author-sarah-wynn-williams-the-silence-is-mine-it-doesnt-have-to-be-yours</guid>
     </item>
 </channel></rss>
