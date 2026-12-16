@@ -3,77 +3,497 @@
   <title>A Character Quiz — Combined Digest</title>
   <link>https://www.acharacterquiz.com</link>
   <description>News, politics, books, history, philosophy, and Chicago — merged into one feed</description>
-  <lastBuildDate>Tue, 15 Dec 2026 13:10:29 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 06:53:58 +0000</lastBuildDate>
   
     <item>
-      <title>[Politics] Veteran-owned small businesses make America great</title>
-      <link>https://thehill.com/opinion/congress-blog/the-administration/6279343-trump-supports-veteran-small-businesses/</link>
-      <description>The Hill: By better coordinating existing federal resources, we can help make veterans’ transition from active duty to civilian life as smooth and rewarding as possible.</description>
-      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/opinion/congress-blog/the-administration/6279343-trump-supports-veteran-small-businesses/</guid>
+      <title>[News / World] Russia and Ukraine say they&#x27;ve exchanged 500 prisoners from each side</title>
+      <link>https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap</link>
+      <description>NPR News: Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.</description>
+      <pubDate>Wed, 16 Dec 2026 06:48:18 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap</guid>
     </item>
     <item>
-      <title>[Politics] Trump tells G20 leaders he doesn’t respect some of them ‘even the slightest’</title>
-      <link>https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/</link>
-      <description>The Hill: President Trump on Monday said there were some Group of 20 (G20) leaders who have not earned his respect. Trump, during a dinner held at his Mar-a-Lago resort on the sidelines of the G20 summit, that there were some world leaders he has known over the past 10 years since entering politics. &amp;#8220;Th</description>
-      <pubDate>Tue, 15 Dec 2026 12:40:32 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/</guid>
+      <title>[News / World] Australia investigates wave of cyberattacks as Albanese urges AI safeguards</title>
+      <link>https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss</link>
+      <description>Al Jazeera: Prime Minister Anthony Albanese calls a virtual meeting of state and federal leaders next week to discuss the breaches.</description>
+      <pubDate>Wed, 16 Dec 2026 06:40:21 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi</title>
+      <link>https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit</link>
+      <description>NYT — World: President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.</description>
+      <pubDate>Wed, 16 Dec 2026 06:32:18 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit</guid>
+    </item>
+    <item>
+      <title>[News / World] Displaced families returning to Iraq’s al-Awja find solidarity and struggle</title>
+      <link>https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss</link>
+      <description>Al Jazeera: In the post-war ruins, al-Awja residents hope to rebuild their homes, reclaim memories, and restore their town.</description>
+      <pubDate>Wed, 16 Dec 2026 06:25:22 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news-analysis/2026/12/16/displaced-families-returning-to-iraqs-al-awja-find-solidarity-and-struggle?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Algeria’s Olympic boxing champ Khelif wins first fight as a pro</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss</link>
+      <description>Al Jazeera: Algerian Olympic boxing champion Imane Khelif has won her first professional fight.</description>
+      <pubDate>Wed, 16 Dec 2026 06:16:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Trump closes G20 summit saying Putin wants a deal, but Zelensky does not</title>
+      <link>https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The two-day summit hosted at Trump&#x27;s golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.</description>
+      <pubDate>Wed, 16 Dec 2026 05:53:15 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Death toll from India’s mine blast rises to at least 18</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss</link>
+      <description>Al Jazeera: Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.</description>
+      <pubDate>Wed, 16 Dec 2026 05:52:18 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?</title>
+      <link>https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss</link>
+      <description>Al Jazeera: Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.</description>
+      <pubDate>Wed, 16 Dec 2026 05:09:41 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Colombian navy finds 3.4 tonnes of cocaine hidden in semi-submarine</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss</link>
+      <description>Al Jazeera: Colombia’s navy, backed by US forces, has seized 3.4 tonnes of cocaine hidden in a semi-submarine in the Pacific Ocean.</description>
+      <pubDate>Wed, 16 Dec 2026 04:54:05 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/16/colombian-navy-finds-3-4-tonnes-of-cocaine-hidden-in-semi-submarine?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Three Salvadoran soldiers killed in Haiti amid anti-gang offensive</title>
+      <link>https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss</link>
+      <description>Al Jazeera: UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.</description>
+      <pubDate>Wed, 16 Dec 2026 04:49:01 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Man faces 29 manslaughter charges over 2010 New Zealand mine disaster</title>
+      <link>https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss</link>
+      <description>Al Jazeera: Police seek extradition of unnamed suspect arrested abroad on Tuesday.</description>
+      <pubDate>Wed, 16 Dec 2026 04:44:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] Paul calls Vance a ‘sad sack,’ accuses him of being ‘softer on socialism’</title>
+      <link>https://thehill.com/homenews/senate/6283869-rand-paul-vance-socialism-clash/</link>
+      <description>The Hill: Sen. Rand Paul (R-Ky.) went after Vice President Vance in a recent interview, referring to the Trump administration’s second-in-command a “sad sack” and continuing a history of tension between the two Republicans. “He thinks, I think, somehow that the way we win is being softer on socialism, being m</description>
+      <pubDate>Wed, 16 Dec 2026 03:56:23 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/senate/6283869-rand-paul-vance-socialism-clash/</guid>
+    </item>
+    <item>
+      <title>[Politics] Beshear Brings Allies to Kentucky for War Room as 2028 Bid Looms</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html</link>
+      <description>NYT — Politics: Gov. Andy Beshear of Kentucky, a Democrat expected to run for president, gathered more than 100 potential supporters for a strategy session this week in his home state.</description>
+      <pubDate>Wed, 16 Dec 2026 03:24:47 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/andy-beshear-2028-presidential-race.html</guid>
+    </item>
+    <item>
+      <title>[Politics] The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html</link>
+      <description>NYT — Politics: For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.</description>
+      <pubDate>Wed, 16 Dec 2026 03:09:35 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump Brings the G20 Into His World, on His Terms, and With His Brand</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html</link>
+      <description>NYT — Politics: President Trump brushed off questions about whether he was profiting from the summit, saying his properties were earning “peanuts a day.”</description>
+      <pubDate>Wed, 16 Dec 2026 02:47:48 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Left-Wing Democrats Who Opposed Jeffries Say They Will Now Back Him</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html</link>
+      <description>NYT — Politics: Seven ultraprogressive incoming lawmakers said they had changed their minds about Representative Hakeem Jeffries, despite having won no concessions from him since his nomination to be speaker.</description>
+      <pubDate>Wed, 16 Dec 2026 02:30:43 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/democrats-jeffries-dsa-chevalier-valdez-speaker.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Grand jury rejected Comey indictment in classified leak case</title>
+      <link>https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/</link>
+      <description>The Hill: A grand jury reportedly rejected an indictment against former FBI Director James Comey last week in a case alleging he leaked sensitive national defense information to the media. CBS News reported that on Tuesday, a federal prosecutor said in court that the federal grand jury decided against indicti</description>
+      <pubDate>Wed, 16 Dec 2026 02:24:49 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/</guid>
+    </item>
+    <item>
+      <title>[Politics] 5 Takeaways From the G20 Summit</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html</link>
+      <description>NYT — Politics: President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”</description>
+      <pubDate>Wed, 16 Dec 2026 02:13:49 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Jensen Huang admitted to sex with more foreign women: Report</title>
+      <link>https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/</link>
+      <description>The Hill: Nvidia CEO Jensen Huang told lawmakers in a classified briefing last week he had sex with more foreign nationals than he previously acknowledged in public, The New York Times reported Tuesday. Huang admitted to having sex with a woman in Taiwan and at least one foreign woman, the Times reported, cit</description>
+      <pubDate>Wed, 16 Dec 2026 02:09:45 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/</guid>
+    </item>
+    <item>
+      <title>[News / World] Supreme Court denies Washington teen&#x27;s request to ban trans athletes in school sports</title>
+      <link>https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state</link>
+      <description>NPR News: For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.</description>
+      <pubDate>Wed, 16 Dec 2026 02:03:40 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state</guid>
+    </item>
+    <item>
+      <title>[Politics] House passes Protect College Sports Act, sending bill back to Senate</title>
+      <link>https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/</link>
+      <description>The Hill: The House on Tuesday passed the Protect College Sports Act, a landmark piece of legislation regulating the big business of college sports and granting the NCAA a key antitrust protection shielding it from litigation over the enforcement of its rules.&amp;#160; The bill&amp;#8217;s passage came less than a w</description>
+      <pubDate>Wed, 16 Dec 2026 01:49:47 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/</guid>
+    </item>
+    <item>
+      <title>[Politics] House Revives College Sports Bill, but Its Fate Remains Uncertain</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html</link>
+      <description>NYT — Politics: Backers of the measure are trying to win approval of sweeping regulation of college athletics before time expires on Congress. But the path in the Senate is murky.</description>
+      <pubDate>Wed, 16 Dec 2026 01:49:03 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/house-revives-college-sports-bill.html</guid>
+    </item>
+    <item>
+      <title>[News / World] G20 exposes rifts between Trump and allies on Russia</title>
+      <link>https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The BBC&#x27;s Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.</description>
+      <pubDate>Wed, 16 Dec 2026 01:44:27 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump fires back at CNN’s Collins: ‘You’re a corrupt person’</title>
+      <link>https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/</link>
+      <description>The Hill: President Trump fired back at CNN chief White House correspondent Kaitlan Collins in a nearly 6-minute-long rant Tuesday, calling her a “corrupt person” and “crooked journalist.” Collins asked Trump at the Group of 20 (G20) summit about voters citing corruption as a key factor in their midterm choic</description>
+      <pubDate>Wed, 16 Dec 2026 01:29:01 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/administration/6283714-trump-kaitlan-collins-corrupt-g20/</guid>
+    </item>
+    <item>
+      <title>[Politics] 6-in-10 want Congress to investigate decision to launch Iran war: Poll</title>
+      <link>https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/</link>
+      <description>The Hill: {beacon} Defense &amp;#038;National Security Defense &amp;#038;National Security &amp;#8202; The Big Story&amp;#160; 6-in-10 want Congress to investigate decision to launch Iran war: Poll More than six-in-10 American voters, 62 percent, want Congress to investigate the Trump administration&amp;#8217;s late February dec</description>
+      <pubDate>Wed, 16 Dec 2026 00:49:26 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump underlines G20 divide over Ukraine with closing shots at Zelensky</title>
+      <link>https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/</link>
+      <description>The Hill: President Trump highlighted the stark divide between Group of 20 (G20) leaders over Ukraine by taking a number of closing shots at Ukrainian President Volodymyr Zelensky during a press conference marking the end of the gathering on Tuesday. Trump told reporters that while he believes Russian Preside</description>
+      <pubDate>Wed, 16 Dec 2026 00:23:44 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/administration/6283582-g20-trump-russia-ukraine-zelensky/</guid>
+    </item>
+    <item>
+      <title>[Politics] Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html</link>
+      <description>NYT — Politics: The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.</description>
+      <pubDate>Wed, 16 Dec 2026 00:12:24 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Shapiro opts Pennsylvania into Trump-backed federal scholarship program</title>
+      <link>https://thehill.com/homenews/state-watch/6283609-shapiro-pennsylvania-school-tax-credit/</link>
+      <description>The Hill: Pennsylvania Gov. Josh Shapiro (D) opted his state into the controversial Federal Scholarship Tax Credit program, breaking from many of his Democratic counterparts across the country.&amp;#160; “The choice before me is simply this—will a Pennsylvania taxpayer be allowed to make a donation to support a P</description>
+      <pubDate>Wed, 16 Dec 2026 00:10:43 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/state-watch/6283609-shapiro-pennsylvania-school-tax-credit/</guid>
+    </item>
+    <item>
+      <title>[Politics] Justice Dept. Opposes Ethics Inquiry in East Potomac Golf Course Case</title>
+      <link>https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html</link>
+      <description>NYT — Politics: In a filing on Tuesday, lawyers representing the Trump administration insisted they had not willfully misled a federal judge about plans to transform the park.</description>
+      <pubDate>Wed, 16 Dec 2026 00:03:10 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/justice-dept-ethics-inquiry-golf.html</guid>
+    </item>
+    <item>
+      <title>[News / World] BBC lawyers to question Trump under oath next month in defamation case</title>
+      <link>https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit</link>
+      <description>NPR News: While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.</description>
+      <pubDate>Tue, 15 Dec 2026 22:37:17 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit</guid>
+    </item>
+    <item>
+      <title>[News / World] Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability</title>
+      <link>https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability</link>
+      <description>NPR News: Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn&#x27;t do enough to address the longer term economic viability of American farms. &lt;br /&gt;&lt;br /&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 22:06:56 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability</guid>
+    </item>
+    <item>
+      <title>[News / World] Russia and Ukraine Swap Record Number of POWs</title>
+      <link>https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html</link>
+      <description>NYT — World: The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.</description>
+      <pubDate>Tue, 15 Dec 2026 21:50:06 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Russia and Ukraine begin largest prisoner exchange of the war</title>
+      <link>https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.</description>
+      <pubDate>Tue, 15 Dec 2026 21:32:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates</title>
+      <link>https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html</link>
+      <description>NYT — World: A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.</description>
+      <pubDate>Tue, 15 Dec 2026 21:15:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] The National Book Critics Circle Longlist for Biography</title>
+      <link>https://bookriot.com/national-book-critics-circle-longlist-for-biography-2026/</link>
+      <description>Book Riot: Here are the books honored as finalists for the National Book Critics Circle in Biography.</description>
+      <pubDate>Tue, 15 Dec 2026 20:40:17 +0000</pubDate>
+      <guid isPermaLink="true">https://bookriot.com/national-book-critics-circle-longlist-for-biography-2026/</guid>
+    </item>
+    <item>
+      <title>[Chicago] Lakeview High-Rise, Washington Park Health Campus OK’d By Zoning Committee</title>
+      <link>https://blockclubchicago.org/2026/12/15/lakeview-high-rise-washington-park-health-campus-okd-by-zoning-committee/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;637&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/Screenshot-2026-12-15-at-10.32.58-AM.png?fit=1024%2C637&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The committee also advanced landmarking</description>
+      <pubDate>Tue, 15 Dec 2026 20:29:43 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/lakeview-high-rise-washington-park-health-campus-okd-by-zoning-committee/</guid>
+    </item>
+    <item>
+      <title>[Chicago] Jake’s Place, A Thin-Crust Spot From Milly’s Pizza In The Pan Owner, Opens Wednesday</title>
+      <link>https://blockclubchicago.org/2026/12/15/jakes-place-a-thin-crust-spot-from-millys-pizza-in-the-pan-owner-opens-wednesday/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/10/IMG_3498-scaled.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;Robert Maleski&#x27;s new restaurant in the former Armand’s Pizze</description>
+      <pubDate>Tue, 15 Dec 2026 20:29:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/jakes-place-a-thin-crust-spot-from-millys-pizza-in-the-pan-owner-opens-wednesday/</guid>
+    </item>
+    <item>
+      <title>[Chicago] Court Theatre’s Tituba gives magnificent voice to the scapegoat of The Crucible</title>
+      <link>https://chicagoreader.com/performing-arts/theater/theater-review/tituba-court-theatre-rockefeller-chapel/</link>
+      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;A Black woman in a long black hooded cloak stands with her arms stretched out slightly from her sides and gazing upward. She is standing on the marble floor of what looks like a church altar.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;829&quot; src=&quot;htt</description>
+      <pubDate>Tue, 15 Dec 2026 20:26:15 +0000</pubDate>
+      <guid isPermaLink="true">https://chicagoreader.com/performing-arts/theater/theater-review/tituba-court-theatre-rockefeller-chapel/</guid>
+    </item>
+    <item>
+      <title>[Chicago] Souvenir offers a loving and comedic portrait of Florence Foster Jenkins</title>
+      <link>https://chicagoreader.com/performing-arts/theater/theater-review/souvenir-theo-florence-foster-jenkins/</link>
+      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;A middle aged man sits at a baby grand, wearing a gray suit. A woman in a light purple 1920s dress with long strands of pearls stands in front of the piano, her hands raised near her face. She is smiling.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;</description>
+      <pubDate>Tue, 15 Dec 2026 20:04:43 +0000</pubDate>
+      <guid isPermaLink="true">https://chicagoreader.com/performing-arts/theater/theater-review/souvenir-theo-florence-foster-jenkins/</guid>
+    </item>
+    <item>
+      <title>[Chicago] Private transporters take a troubled teen on a road trip in L.C. Bernadine’s Flying Monkeys</title>
+      <link>https://chicagoreader.com/performing-arts/theater/theater-review/flying-monkeys-redtwist-theatre/</link>
+      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;A dark room with cement walls. Three actors sit in gray seats as if in a car. The actor at left is a woman with red hair in a pony tail, wearing a dark polo shirt and brown trousers. At the wheel is a middle aged white man with gray hair, wearing the same outfit. Behind them is a y</description>
+      <pubDate>Tue, 15 Dec 2026 19:39:21 +0000</pubDate>
+      <guid isPermaLink="true">https://chicagoreader.com/performing-arts/theater/theater-review/flying-monkeys-redtwist-theatre/</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] The National Book Critics Circle Longlist for Fiction</title>
+      <link>https://bookriot.com/national-book-critics-circle-longlist-for-fiction/</link>
+      <description>Book Riot: Here are the books honored as finalists for the National Book Critics Circle in Fiction.</description>
+      <pubDate>Tue, 15 Dec 2026 19:36:23 +0000</pubDate>
+      <guid isPermaLink="true">https://bookriot.com/national-book-critics-circle-longlist-for-fiction/</guid>
+    </item>
+    <item>
+      <title>[News / World] Seeing Leonardo da Vinci&#x27;s Last Supper to get easier - but more expensive</title>
+      <link>https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.</description>
+      <pubDate>Tue, 15 Dec 2026 19:32:53 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Chicago] Nativity in Black celebrates the season and community</title>
+      <link>https://chicagoreader.com/performing-arts/theater/theater-review/nativity-in-black-eta-creative-arts-foundation/</link>
+      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;Seven Black performers stand onstage. Some wear clothing with African cloth, others are in white robes. The man at the front wears contemporary tan trousers and a light shirt. Swathes of white fabric hang over the stage&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-</description>
+      <pubDate>Tue, 15 Dec 2026 19:21:21 +0000</pubDate>
+      <guid isPermaLink="true">https://chicagoreader.com/performing-arts/theater/theater-review/nativity-in-black-eta-creative-arts-foundation/</guid>
+    </item>
+    <item>
+      <title>[News / World] Saddam Hussein&#x27;s interrogator reveals intimate details about the fallen dictator</title>
+      <link>https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro</link>
+      <description>NPR News: FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.</description>
+      <pubDate>Tue, 15 Dec 2026 19:10:20 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro</guid>
+    </item>
+    <item>
+      <title>[Chicago] Pritzker Signs Stadium Authority Bill Clearing Path For Bears To Build In Illinois</title>
+      <link>https://blockclubchicago.org/2026/12/15/pritzker-signs-stadium-authority-bill-clearing-path-for-bears-to-build-in-illinois/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;Gov. JB Pritzker speaks at a news conference after signing a bill aimed at keeping the Chicago Bears in Illinois on Dec. 3, 2026.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/2</description>
+      <pubDate>Tue, 15 Dec 2026 19:03:08 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/pritzker-signs-stadium-authority-bill-clearing-path-for-bears-to-build-in-illinois/</guid>
+    </item>
+    <item>
+      <title>[Chicago] ComEd’s Proposed Lincoln Park Substation Rejected By State Regulators</title>
+      <link>https://blockclubchicago.org/2026/12/15/comeds-proposed-lincoln-park-substation-rejected-by-state-regulators-after-months-of-neighbor-pushback/</link>
+      <description>Block Club Chicago: The Illinois Commerce Commission rejected the utility&#x27;s proposal after nearly a year of organizing by neighbors and pressure from elected officials who argued the Diversey site was the wrong place for a substation.</description>
+      <pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/comeds-proposed-lincoln-park-substation-rejected-by-state-regulators-after-months-of-neighbor-pushback/</guid>
+    </item>
+    <item>
+      <title>[News / World] U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo</title>
+      <link>https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html</link>
+      <description>NYT — World: The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.</description>
+      <pubDate>Tue, 15 Dec 2026 18:50:11 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea</title>
+      <link>https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html</link>
+      <description>NYT — World: A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.</description>
+      <pubDate>Tue, 15 Dec 2026 18:26:50 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Trump agrees to answer questions under oath in BBC defamation lawsuit</title>
+      <link>https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.</description>
+      <pubDate>Tue, 15 Dec 2026 18:22:58 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] The National Book Critics Circle Longlist for Criticism</title>
+      <link>https://bookriot.com/national-book-critics-circle-longlist-for-criticism-2026/</link>
+      <description>Book Riot: Here are the books honored as finalists for the National Book Critics Circle in Criticism.</description>
+      <pubDate>Tue, 15 Dec 2026 18:13:37 +0000</pubDate>
+      <guid isPermaLink="true">https://bookriot.com/national-book-critics-circle-longlist-for-criticism-2026/</guid>
+    </item>
+    <item>
+      <title>[News / World] Point at which humans can no longer keep pace with AI has begun, Anthropic says</title>
+      <link>https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Co-founder Jack Clark says the so-called &quot;singularity&quot; - which has long been predicted by leading figures in AI - is under way.</description>
+      <pubDate>Tue, 15 Dec 2026 18:02:43 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Chicago] The boycott of Boiler Room reaches Chicago</title>
+      <link>https://chicagoreader.com/music/gossip-wolf/boycott-boiler-room-immersion-kkr-israel-palestine-radius-justin-juice-hongosh/</link>
+      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;The Boycott Room logo, consisting of a dark circle with the words &amp;quot;Boycott Boiler Room&amp;quot; in white text and &amp;quot;Boiler&amp;quot; crossed out in red; the background is dark red blobs on a red field&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;76</description>
+      <pubDate>Tue, 15 Dec 2026 17:39:49 +0000</pubDate>
+      <guid isPermaLink="true">https://chicagoreader.com/music/gossip-wolf/boycott-boiler-room-immersion-kkr-israel-palestine-radius-justin-juice-hongosh/</guid>
+    </item>
+    <item>
+      <title>[News / World] Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years</title>
+      <link>https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird</link>
+      <description>The Guardian — World: &lt;p&gt;Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct&lt;/p&gt;&lt;p&gt;The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.&lt;/p&gt;&lt;p&gt;The </description>
+      <pubDate>Tue, 15 Dec 2026 17:31:49 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird</guid>
+    </item>
+    <item>
+      <title>[News / World] AfD premier plans office to organise &#x27;remigration&#x27; from eastern German state</title>
+      <link>https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.</description>
+      <pubDate>Tue, 15 Dec 2026 17:02:38 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Takeaways from the Trump-hosted G20 summit</title>
+      <link>https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways</link>
+      <description>NPR News: Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.</description>
+      <pubDate>Tue, 15 Dec 2026 17:01:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways</guid>
+    </item>
+    <item>
+      <title>[News / World] A politician said Jesus&#x27; family would be arrested by ICE.  A fierce debate ensued</title>
+      <link>https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued</link>
+      <description>NPR News: &quot;If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,&quot; said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.</description>
+      <pubDate>Tue, 15 Dec 2026 16:53:24 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued</guid>
+    </item>
+    <item>
+      <title>[History] Uncorking the history of wine</title>
+      <link>https://www.historyextra.com/membership/uncorking-the-history-of-wine-podcast/</link>
+      <description>HistoryExtra: Kathleen Burk takes us on a whistle-stop historical wine tour around the globe</description>
+      <pubDate>Tue, 15 Dec 2026 16:29:57 +0000</pubDate>
+      <guid isPermaLink="true">https://www.historyextra.com/membership/uncorking-the-history-of-wine-podcast/</guid>
     </item>
     <item>
       <title>[News / World] Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms</title>
       <link>https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html</link>
       <description>NYT — World: More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.</description>
-      <pubDate>Tue, 15 Dec 2026 12:39:36 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 16:29:07 +0000</pubDate>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html</guid>
     </item>
     <item>
-      <title>[News / World] G20 begins with notable absences. And, teen to be charged as adult in Liang killing</title>
-      <link>https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai</link>
-      <description>NPR News: Trump barred South Africa&#x27;s President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.</description>
-      <pubDate>Tue, 15 Dec 2026 12:31:01 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai</guid>
+      <title>[History] Anne of Cleves: The queen who outsmarted Henry VIII</title>
+      <link>https://www.historyextra.com/membership/six-wives-academy-tracy-borman-episode-4/</link>
+      <description>HistoryExtra: Professor Tracy Borman looks beyond the story about Anne of Cleves&#x27;s portrait to find a woman go knew her mind and knew how to play the game. Join us for episode four…</description>
+      <pubDate>Tue, 15 Dec 2026 15:23:34 +0000</pubDate>
+      <guid isPermaLink="true">https://www.historyextra.com/membership/six-wives-academy-tracy-borman-episode-4/</guid>
     </item>
     <item>
-      <title>[News / World] Who is Zineb Bentahila, Morocco’s first ambassador to Israel?</title>
-      <link>https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss</link>
-      <description>Al Jazeera: Morocco names first ambassador to Israel, deepening ties six years after signing the Abraham Accords.</description>
-      <pubDate>Tue, 15 Dec 2026 12:18:24 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/15/who-is-zineb-bentahila-moroccos-first-ambassador-to-israel?traffic_source=rss</guid>
+      <title>[History] Jane Seymour: Henry VIII’s ‘favourite wife’ wasn’t who you think</title>
+      <link>https://www.historyextra.com/membership/six-wives-academy-tracy-borman-episode-3/</link>
+      <description>HistoryExtra: In episode three of her HistoryExtra Academy series on the wives of Henry VIII, Professor Tracy Borman argues that Seymour is the most misrepresented of all the queens</description>
+      <pubDate>Tue, 15 Dec 2026 15:20:09 +0000</pubDate>
+      <guid isPermaLink="true">https://www.historyextra.com/membership/six-wives-academy-tracy-borman-episode-3/</guid>
     </item>
     <item>
-      <title>[News / World] Tunisia court upholds life sentence for Rached Ghannouchi</title>
-      <link>https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss</link>
-      <description>Al Jazeera: Lawyer claims Ghannouchi’s sentence reflects judicial interference and violates principles of independence and fairness.</description>
-      <pubDate>Tue, 15 Dec 2026 12:14:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss</guid>
+      <title>[Chicago] Fire Breaks Out At South Side Auto Repair Shop</title>
+      <link>https://blockclubchicago.org/2026/12/15/fire-breaks-out-at-south-side-auto-repair-shop/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;A fire broke out at Fred&amp;#039;s Auto Repair, 4301 S. Princeton Ave., around 8 a.m. Tuesday, Dec. 15, 2026.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;768&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/fire-scaled.jpeg?fit=102</description>
+      <pubDate>Tue, 15 Dec 2026 15:10:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/fire-breaks-out-at-south-side-auto-repair-shop/</guid>
     </item>
     <item>
-      <title>[Politics] A flood of public money is keeping the worst ideas in education afloat</title>
-      <link>https://thehill.com/opinion/education/6266504-public-schools-pay-bad-ideas/</link>
-      <description>The Hill: It pays to sell terrible ideas to public schools.</description>
-      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/opinion/education/6266504-public-schools-pay-bad-ideas/</guid>
+      <title>[Chicago] A South Side Public Housing Community Is Banking On Bitcoin To Build Generational Wealth</title>
+      <link>https://blockclubchicago.org/2026/12/15/a-south-side-public-housing-community-is-banking-on-bitcoin-to-build-generational-wealth/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/Tolbyus-on-Block-9-3-scaled.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;Altgeld Gardens native Tolbyus Shephard launched</description>
+      <pubDate>Tue, 15 Dec 2026 15:01:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/a-south-side-public-housing-community-is-banking-on-bitcoin-to-build-generational-wealth/</guid>
     </item>
     <item>
-      <title>[News / World] Photographer tells stories of children’s realities in Gaza</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss</link>
-      <description>Al Jazeera: A photographer in Gaza has documented the realities, dreams and wishes of displaced Palestinian children in the Strip.</description>
-      <pubDate>Tue, 15 Dec 2026 11:58:16 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/15/photographer-tells-stories-of-childrens-realities-in-gaza?traffic_source=rss</guid>
+      <title>[Books &amp; Literature] Artifice and Transcendence: Marina Abramović Plays Herself</title>
+      <link>https://www.theparisreview.org/blog/2026/12/15/marina-abramovic-plays-herself/</link>
+      <description>The Paris Review: I moved to approach Abramović. She seemed to realize that someone was watching her. Did we make eye contact? Did something pass between us?</description>
+      <pubDate>Tue, 15 Dec 2026 15:00:39 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theparisreview.org/blog/2026/12/15/marina-abramovic-plays-herself/</guid>
     </item>
     <item>
-      <title>[News / World] Is the EU able to survive Europe’s rising far-right tide?</title>
-      <link>https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss</link>
-      <description>Al Jazeera: Centre-right political parties have been collaborating with far-right parties, raising alarm.</description>
-      <pubDate>Tue, 15 Dec 2026 11:57:48 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/features/2026/12/15/is-the-eu-able-to-survive-europes-rising-far-right-tide?traffic_source=rss</guid>
+      <title>[Chicago] Pivot Gang, The West Side Rap ‘Boy Band,’ Is Back</title>
+      <link>https://blockclubchicago.org/2026/12/15/pivot-gang-the-west-side-rap-boy-band-is-back/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/11/DAY-THREE_BTS-188-1-scaled.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The rap collective has a new album — their first </description>
+      <pubDate>Tue, 15 Dec 2026 14:55:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/pivot-gang-the-west-side-rap-boy-band-is-back/</guid>
     </item>
     <item>
-      <title>[News / World] ‘Containment dressed up as deal-making’: Trump, Xi set for 4th meet of 2026</title>
-      <link>https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss</link>
-      <description>Al Jazeera: Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.</description>
-      <pubDate>Tue, 15 Dec 2026 11:48:47 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss</guid>
+      <title>[Chicago] New Beverly Studio Clara Pilates Pays Homage To The Woman Who Co-Founded The Workout</title>
+      <link>https://blockclubchicago.org/2026/12/15/new-beverly-studio-clara-pilates-pays-homage-to-the-woman-who-co-founded-the-workout/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;Beverly resident and Clara Pilates founder Katherine Moreno stands with her equipment in the new Beverly pilates studio on Dec. 8, 2026.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/20</description>
+      <pubDate>Tue, 15 Dec 2026 14:50:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/15/new-beverly-studio-clara-pilates-pays-homage-to-the-woman-who-co-founded-the-workout/</guid>
+    </item>
+    <item>
+      <title>[News / World] Israel and EU&#x27;s top diplomats promise to repair strained relations</title>
+      <link>https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.</description>
+      <pubDate>Tue, 15 Dec 2026 14:46:47 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] Book Riot’s Deals of the Day for December 15, 2026</title>
+      <link>https://bookriot.com/book-riots-deals-of-the-day-for-december-15-2026/</link>
+      <description>Book Riot: Today&#x27;s book deals include a work of gothic horror, a giant glowing jellyfish, the world&#x27;s most fascinating places, and more.</description>
+      <pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://bookriot.com/book-riots-deals-of-the-day-for-december-15-2026/</guid>
+    </item>
+    <item>
+      <title>[News / World] Nearly 300 killed in security operation against Haitian gangs in Carrefour</title>
+      <link>https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour</link>
+      <description>The Guardian — World: &lt;p&gt;UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers&lt;/p&gt;&lt;p&gt;Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that </description>
+      <pubDate>Tue, 15 Dec 2026 13:59:12 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour</guid>
+    </item>
+    <item>
+      <title>[News / World] Rescuers in India race to reach dozens trapped underground after mine blast</title>
+      <link>https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast</link>
+      <description>NPR News: The explosion Sunday evening ripped through the mine in the state&#x27;s Kulti area near the city of Asansol.</description>
+      <pubDate>Tue, 15 Dec 2026 13:58:16 +0000</pubDate>
+      <guid isPermaLink="true">https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast</guid>
+    </item>
+    <item>
+      <title>[News / World] Venezuela announces presidential pardon for more than 1,000 political prisoners</title>
+      <link>https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon</link>
+      <description>The Guardian — World: &lt;p&gt;Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases&lt;/p&gt;&lt;p&gt;Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners.&lt;/p&gt;&lt;p&gt;Delcy Rodríguez had promised the pardons two weeks ago, and announced on M</description>
+      <pubDate>Tue, 15 Dec 2026 13:52:00 +0000</pubDate>
+      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon</guid>
     </item>
     <item>
       <title>[History] God or glory: why did people go on crusade?</title>
@@ -83,53 +503,11 @@
       <guid isPermaLink="true">https://www.historyextra.com/membership/crusades-full-story-episode-1/</guid>
     </item>
     <item>
-      <title>[News / World] Who is Israel’s new deputy foreign minister, Devorah Sharifian Bachar?</title>
-      <link>https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss</link>
-      <description>Al Jazeera: Israel&amp;#039;s new Iranian-born deputy foreign minister called for an end to the Islamic Republic in Persian-language media.</description>
-      <pubDate>Tue, 15 Dec 2026 11:38:48 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/15/who-is-israels-new-deputy-foreign-minister-devorah-sharifian-bachar?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Aden: Between the Houthi threat and political disputes</title>
-      <link>https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss</link>
-      <description>Al Jazeera: The Yemeni government&amp;#039;s main challenge in Aden is not the Houthi expansion but conflicting political projects.</description>
-      <pubDate>Tue, 15 Dec 2026 11:36:36 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news-analysis/2026/12/15/aden-between-the-houthi-threat-and-political-disputes?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] South Africa&#x27;s top court strikes down rape law in landmark ruling on consent</title>
-      <link>https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.</description>
-      <pubDate>Tue, 15 Dec 2026 11:32:52 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
       <title>[Books &amp; Literature] Lit Hub Daily: December 15, 2026</title>
       <link>https://lithub.com/lit-hub-daily-december-15-2026/</link>
       <description>Literary Hub: These titles might not be new, but they&amp;#8217;re (mostly) new to us. Here are the 34 best old books we read in 2026. &amp;#124; Lit Hub Reading Lists The best reviewed nonfiction books of 2026 include work by Gisèle Pelicot,</description>
       <pubDate>Tue, 15 Dec 2026 11:30:43 +0000</pubDate>
       <guid isPermaLink="true">https://lithub.com/lit-hub-daily-december-15-2026/</guid>
-    </item>
-    <item>
-      <title>[News / World] What creates a successful entrepreneur? Early work experience may matter more than startup money</title>
-      <link>https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money</link>
-      <description>NPR News: A sweeping study of nearly &lt;em&gt;10 million&lt;/em&gt; American founders suggests early-career experience may matter more than financing in determining who starts a successful business.</description>
-      <pubDate>Tue, 15 Dec 2026 11:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money</guid>
-    </item>
-    <item>
-      <title>[News / World] Top court asks for Air India crash report to be submitted confidentially</title>
-      <link>https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Global standards on aircraft accident investigations require countries to make reports public.</description>
-      <pubDate>Tue, 15 Dec 2026 11:29:12 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Trump hosts G20 summit with a few leaders ‘he doesn’t like’</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss</link>
-      <description>Al Jazeera: Trump hosts G20 summit with a few leaders ‘he doesn’t like’</description>
-      <pubDate>Tue, 15 Dec 2026 11:23:59 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] The National Book Critics Circle Longlist for Autobiography</title>
@@ -139,32 +517,11 @@
       <guid isPermaLink="true">https://bookriot.com/the-national-book-critics-circle-longlist-for-autobiography-2026/</guid>
     </item>
     <item>
-      <title>[News / World] Venezuela pardons more than 1,000 people detained over political protests</title>
-      <link>https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.</description>
-      <pubDate>Tue, 15 Dec 2026 11:21:45 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
       <title>[History] How did the teddy bear get its name? The surprisingly dark history of a cuddly toy</title>
       <link>https://www.historyextra.com/membership/how-did-the-teddy-bear-get-its-name-the-surprisingly-dark-history-of-a-cuddly-toy/</link>
       <description>HistoryExtra: Perhaps the question should be: would we have the beloved toy at all if the 26th president of the United States had more luck on a hunting trip?</description>
       <pubDate>Tue, 15 Dec 2026 11:15:39 +0000</pubDate>
       <guid isPermaLink="true">https://www.historyextra.com/membership/how-did-the-teddy-bear-get-its-name-the-surprisingly-dark-history-of-a-cuddly-toy/</guid>
-    </item>
-    <item>
-      <title>[News / World] Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny</title>
-      <link>https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny</link>
-      <description>NPR News: As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.</description>
-      <pubDate>Tue, 15 Dec 2026 11:11:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny</guid>
-    </item>
-    <item>
-      <title>[News / World] US star Dionne Warwick, 86, announces retirement from performing</title>
-      <link>https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Warwick wrote on social media that, after an almost 66-year career, her feet were getting &quot;a little tired&quot;.</description>
-      <pubDate>Tue, 15 Dec 2026 11:08:09 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] What’s Your Favorite Queer Book of 2026? (Survey)</title>
@@ -181,41 +538,6 @@
       <guid isPermaLink="true">https://bookriot.com/the-most-popular-books-in-public-libraries-in-2026/</guid>
     </item>
     <item>
-      <title>[Politics] Trump faces ethics questions as world leaders gather at his Miami resort</title>
-      <link>https://thehill.com/homenews/administration/6280209-trump-hosts-g20-doral-resort/</link>
-      <description>The Hill: President Trump is hosting the Group of 20 (G20) summit this year at his Miami resort, a setting that is raising ethical questions for the administration as it mixes the president’s personal business with his presidential duties. Some of the global leaders attending the critical summit are staying a</description>
-      <pubDate>Tue, 15 Dec 2026 11:00:48 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/administration/6280209-trump-hosts-g20-doral-resort/</guid>
-    </item>
-    <item>
-      <title>[News / World] Oklahoma town reels after police force quits following violent traffic stop</title>
-      <link>https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.</description>
-      <pubDate>Tue, 15 Dec 2026 11:00:17 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[Politics] The Toll of E.P.A. Rollbacks in One Texas Town</title>
-      <link>https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html</link>
-      <description>NYT — Politics: A Trump administration waiver has allowed a chemical plant in Port Neches, Texas, to spew carcinogens. Residents may not know what is in the air.</description>
-      <pubDate>Tue, 15 Dec 2026 11:00:10 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/podcasts/the-daily/pollution-epa-rollbacks-texas-environment.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Trump puts Mamdani in a bind with Jacky Liang pressure campaign</title>
-      <link>https://thehill.com/homenews/administration/6280445-trump-jacky-liang-attack-progressive-politicians/</link>
-      <description>The Hill: President Trump&amp;#8217;s calls for a tougher response to the deadly beating of a chef on a Brooklyn subway last month are putting New York City&amp;#8217;s leading liberals in a tough spot.  Due to a New York law, one of the suspects will not be tried as an adult because he was 12 when the attack&amp;#8230;</description>
-      <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/administration/6280445-trump-jacky-liang-attack-progressive-politicians/</guid>
-    </item>
-    <item>
-      <title>[Politics] 3 things the GOP could have done with unified control of Washington</title>
-      <link>https://thehill.com/homenews/analysis/6280245-gop-legislative-failure-immigration-ai/</link>
-      <description>The Hill: As the 119th Congress tumbles, tax over teakettle, to the end of its two years, there is much discussion about all the work left to do and how little time there is to do it. Can lawmakers pass a farm bill, annual defense authorization, counterterrorism surveillance, confirm judges, patch Medicare, e</description>
-      <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/analysis/6280245-gop-legislative-failure-immigration-ai/</guid>
-    </item>
-    <item>
       <title>[Books &amp; Literature] The Best Cozy Sci-Fi and Fantasy Books You Might’ve Missed in 2026</title>
       <link>https://bookriot.com/cozy-sci-fi-and-fantasy-books-2026/</link>
       <description>Book Riot: From magical trains to moss covered spaceships, these cozy SFF books from 2026 are some of the best books you don&#x27;t want to have missed.</description>
@@ -230,13 +552,6 @@
       <guid isPermaLink="true">https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less</guid>
     </item>
     <item>
-      <title>[Books &amp; Literature] 📚 Ripped off to expedite the process</title>
-      <link>https://bookriot.com/ripped-off-to-expedite-the-process/</link>
-      <description>Book Riot: Meta would rather destroy books than pay authors.</description>
-      <pubDate>Tue, 15 Dec 2026 10:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bookriot.com/ripped-off-to-expedite-the-process/</guid>
-    </item>
-    <item>
       <title>[Philosophy] AI &amp; the Demand for College Professors</title>
       <link>https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/</link>
       <description>Daily Nous: &lt;p&gt;According to the National Center for Education Statistics, the total number of college and university faculty in the United States, including full-time and part-time faculty, [&amp;#8230;]&lt;/p&gt;
@@ -245,88 +560,11 @@
       <guid isPermaLink="true">https://dailynous.com/2026/12/15/ai-the-demand-for-college-professors/</guid>
     </item>
     <item>
-      <title>[News / World] Trump says &#x27;it takes two to tango&#x27; to end war in Ukraine after Putin addresses G20</title>
-      <link>https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.</description>
-      <pubDate>Tue, 15 Dec 2026 10:24:52 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Putin tells the G20 in a video address that Russia is open to peace with Ukraine</title>
-      <link>https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine</link>
-      <description>NPR News: Putin&#x27;s rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader&#x27;s defiance of international pressure to halt the fighting in Ukraine.</description>
-      <pubDate>Tue, 15 Dec 2026 10:16:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine</guid>
-    </item>
-    <item>
-      <title>[Politics] Jensen Huang, Nvidia’s C.E.O., Wasn’t Among the Billionaires at the G20 Dinner Hosted by Trump</title>
-      <link>https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html</link>
-      <description>NYT — Politics: The chip maker’s chief executive, Jensen Huang, did not join the festivities. Heads of state and other tech executives attended, including Elon Musk and Sam Altman.</description>
-      <pubDate>Tue, 15 Dec 2026 10:04:04 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html</guid>
-    </item>
-    <item>
       <title>[News / World] How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister</title>
       <link>https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html</link>
       <description>NYT — World: Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.</description>
       <pubDate>Tue, 15 Dec 2026 10:02:23 +0000</pubDate>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Data Center Wars Coming to the Early States of 2028 Democratic Primary</title>
-      <link>https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html</link>
-      <description>NYT — Politics: Opposition to data centers animated the midterm elections, but those who view the industry as an economic development boon are planning to get that message across, starting in just a few days.</description>
-      <pubDate>Tue, 15 Dec 2026 10:02:13 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/data-center-wars-coming-to-the-early-states-of-2028-democratic-primary.html</guid>
-    </item>
-    <item>
-      <title>[News / World] &#x27;Very random&#x27;: Trump&#x27;s Truth Social venture is merging with a nuclear fusion company</title>
-      <link>https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion</link>
-      <description>NPR News: Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It&#x27;s a deal that not many – in Wall Street or in nuclear fusion – seem to understand.</description>
-      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion</guid>
-    </item>
-    <item>
-      <title>[News / World] How Indiana businesses got Republicans and Democrats to tackle hospital prices</title>
-      <link>https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana</link>
-      <description>NPR News: Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don&#x27;t meet price limits set by the state.</description>
-      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] All I Do is Read Work by Indigenous Queer Writers</title>
-      <link>https://bookriot.com/books-by-indigenous-queer-writers/</link>
-      <description>Book Riot: Laura Vincent, the author of Hoods Landing, about a queer and Indigenous family in Auckland, recommends more queer and Indigenous books.</description>
-      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bookriot.com/books-by-indigenous-queer-writers/</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] 6 of the Best New Book Releases Out December 15, 2026</title>
-      <link>https://bookriot.com/new-book-releases-december-15-2026/</link>
-      <description>Book Riot: There is a precious picture book full of African proverbs, a new Dungeon Crawler Carl-esque manga, the best debut short stories, and more.</description>
-      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bookriot.com/new-book-releases-december-15-2026/</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] The 2026 Canon Contenders</title>
-      <link>https://bookriot.com/zero-to-well-read-2026-canon-contenders/</link>
-      <description>Book Riot: We&#x27;re looking back at this year&#x27;s award-winning books, pop culture phenomena, book club picks, and crossover hits for 2026 canon contenders.</description>
-      <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://bookriot.com/zero-to-well-read-2026-canon-contenders/</guid>
-    </item>
-    <item>
-      <title>[News / World] Cyberattack leaves shelves empty and halts online shopping at Australia&#x27;s Woolworths grocery stores</title>
-      <link>https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store</link>
-      <description>NPR News: Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company&#x27;s effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of</description>
-      <pubDate>Tue, 15 Dec 2026 09:30:15 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store</guid>
-    </item>
-    <item>
-      <title>[News / World] Morning news brief</title>
-      <link>https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief</link>
-      <description>NPR News: Trump is set to meet China&#x27;s Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.</description>
-      <pubDate>Tue, 15 Dec 2026 09:08:35 +0000</pubDate>
-      <guid isPermaLink="true">https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] Afternoon Hours of a Hermit by Patrick Cottrell review – grief, gender and the search for self-knowledge</title>
@@ -357,20 +595,6 @@
       <guid isPermaLink="true">https://lithub.com/the-bible-is-already-queer/</guid>
     </item>
     <item>
-      <title>[News / World] What&#x27;s at stake as Trump and Xi meet for the fourth time this year?</title>
-      <link>https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.</description>
-      <pubDate>Tue, 15 Dec 2026 08:47:52 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[Politics] Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats</title>
-      <link>https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html</link>
-      <description>NYT — Politics: The preliminary agreements solidify American economic ties with two of China’s neighbors, while leaving significant trade barriers in place.</description>
-      <pubDate>Tue, 15 Dec 2026 08:45:53 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html</guid>
-    </item>
-    <item>
       <title>[History] History puzzles advent calendar: 15 December</title>
       <link>https://www.historyextra.com/period/general-history/history-puzzles-advent-calendar-15-december/</link>
       <description>HistoryExtra: It&#x27;s day 15 of our advent calendar of history puzzles…</description>
@@ -397,13 +621,6 @@
       <description>Literary Hub: In 2012, I met Clara, a small, sturdy woman with a warm, self-effacing smile. I was a young attorney at a legal organization in Chicago, where she had come to seek help bringing a lawsuit against her employer. She worked</description>
       <pubDate>Tue, 15 Dec 2026 08:20:43 +0000</pubDate>
       <guid isPermaLink="true">https://lithub.com/on-the-importance-of-survivor-centered-approaches-to-fight-gender-based-violence/</guid>
-    </item>
-    <item>
-      <title>[News / World] Hope and anguish as Indian miners remain trapped since Sunday</title>
-      <link>https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.</description>
-      <pubDate>Tue, 15 Dec 2026 07:53:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&amp;at_campaign=rss</guid>
     </item>
     <item>
       <title>[News / World] ‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients</title>
@@ -434,88 +651,11 @@
       <guid isPermaLink="true">https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report</guid>
     </item>
     <item>
-      <title>[Chicago] All Well Is Chicago’s Newest Michelin Star</title>
-      <link>https://blockclubchicago.org/2026/12/14/all-well-is-chicagos-newest-michelin-star/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;The team at All Well, 111 N. Carpenter St., which was awarded a Michelin star in December 2026.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;813&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/AllWellIG.jpg?fit=1024%2C813&amp;amp;ss</description>
-      <pubDate>Tue, 15 Dec 2026 04:11:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/all-well-is-chicagos-newest-michelin-star/</guid>
-    </item>
-    <item>
-      <title>[Politics] Ocasio-Cortez on Trump’s refusal to sign Epstein bill: ‘This guy’s all over the Epstein files’</title>
-      <link>https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/</link>
-      <description>The Hill: Rep. Alexandria Ocasio-Cortez (D-N.Y.) said she believed President Trump’s refusal to sign the second iteration of the Epstein Files Transparency Act (EFTA) was because he was “all over the Epstein files.” “Why do you think [Trump won’t sign]? This guy&amp;#8217;s all over the Epstein files,” she told r</description>
-      <pubDate>Tue, 15 Dec 2026 03:48:58 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/house/6280551-ocasio-cortez-epstein-files-transparency-act/</guid>
-    </item>
-    <item>
-      <title>[Politics] On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education</title>
-      <link>https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html</link>
-      <description>NYT — Politics: The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles.</description>
-      <pubDate>Tue, 15 Dec 2026 03:10:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Lutnick won’t share private conversations with Trump during Nvidia hearing: Report</title>
-      <link>https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/</link>
-      <description>The Hill: Commerce Secretary Howard Lutnick reportedly will not share his private conversations with President Trump during his upcoming Senate Banking Committee hearing next week, according to a new report.  Lutnick is scheduled to testify Thursday after multiple reports alleged he took a softer line on Nvid</description>
-      <pubDate>Tue, 15 Dec 2026 02:57:13 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/administration/6280521-lutnick-will-not-share-trump-conversations/</guid>
-    </item>
-    <item>
-      <title>[Politics] 2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang</title>
-      <link>https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html</link>
-      <description>NYT — Politics: Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.</description>
-      <pubDate>Tue, 15 Dec 2026 02:29:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html</guid>
-    </item>
-    <item>
-      <title>[News / World] Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe</title>
-      <link>https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html</link>
-      <description>NYT — World: As China bites into European industry, Brussels is racing to keep the continent in business.</description>
-      <pubDate>Tue, 15 Dec 2026 00:22:51 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.</title>
-      <link>https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html</link>
-      <description>NYT — Politics: Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.</description>
-      <pubDate>Mon, 14 Dec 2026 23:06:59 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans</title>
-      <link>https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html</link>
-      <description>NYT — Politics: She’s leaving the Senate just as Democrats claim a big majority.</description>
-      <pubDate>Mon, 14 Dec 2026 23:02:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html</guid>
-    </item>
-    <item>
       <title>[News / World] Morocco appoints first ambassador to Israel to deepen ties</title>
       <link>https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador</link>
-      <description>The Guardian — World: &lt;p&gt;Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government&lt;/p&gt;&lt;p&gt;Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward c</description>
+      <description>The Guardian — World: &lt;p&gt;Zineb Bentahila’s new role marks step toward closer ties days after Israel swore in a new government&lt;/p&gt;&lt;p&gt;Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the cou</description>
       <pubDate>Mon, 14 Dec 2026 22:54:23 +0000</pubDate>
       <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador</guid>
-    </item>
-    <item>
-      <title>[Chicago] Incoming Top Cop Vows To Do Things The ‘Right Way’ After Visit To Police Torture Center</title>
-      <link>https://blockclubchicago.org/2026/12/14/new-top-cop-vows-to-do-things-the-right-way-after-visit-to-police-torture-center/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/121426-CPD-Novalez-Johnson-Presser-Colin-Boyle-2168.jpg?fit=1024%2C682&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;Angel Novalez is a 26-ye</description>
-      <pubDate>Mon, 14 Dec 2026 21:38:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/new-top-cop-vows-to-do-things-the-right-way-after-visit-to-police-torture-center/</guid>
-    </item>
-    <item>
-      <title>[Chicago] Lathrop Homes Finally Sees Construction Start On Last Phase Of Redevelopment</title>
-      <link>https://blockclubchicago.org/2026/12/14/lathrop-homes-finally-sees-construction-start-on-final-phase-of-redevelopment/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;681&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/121426-Lathrop-Homes-Redevelopment-Colin-Boyle-39.jpg?fit=1024%2C681&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The $250 million project w</description>
-      <pubDate>Mon, 14 Dec 2026 20:40:44 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/lathrop-homes-finally-sees-construction-start-on-final-phase-of-redevelopment/</guid>
-    </item>
-    <item>
-      <title>[News / World] Revered Indigenous leader Raoni Metuktire dies in Brazil</title>
-      <link>https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil</link>
-      <description>The Guardian — World: &lt;p&gt;Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands&lt;/p&gt;&lt;p&gt;Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, ha</description>
-      <pubDate>Mon, 14 Dec 2026 20:12:46 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil</guid>
     </item>
     <item>
       <title>[Chicago] Sit happens</title>
@@ -526,47 +666,12 @@
       <guid isPermaLink="true">https://chicagoreader.com/news/sit-happens/</guid>
     </item>
     <item>
-      <title>[News / World] Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa</title>
-      <link>https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html</link>
-      <description>NYT — World: Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.</description>
-      <pubDate>Mon, 14 Dec 2026 19:59:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html</guid>
-    </item>
-    <item>
       <title>[Philosophy] Hilde Lindemann (1947-2026)</title>
       <link>https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/</link>
       <description>Daily Nous: &lt;p&gt;Hilde Lindemann, professor emerita of philosophy at Michigan State University, has died. Professor Lindemann was well known for her work in bioethics, feminist ethics, philosophy [&amp;#8230;]&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/&quot;&gt;Hilde Lindemann (1947-</description>
       <pubDate>Mon, 14 Dec 2026 19:08:08 +0000</pubDate>
       <guid isPermaLink="true">https://dailynous.com/2026/12/14/hilde-lindemann-1947-2026/</guid>
-    </item>
-    <item>
-      <title>[News / World] Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before</title>
-      <link>https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html</link>
-      <description>NYT — World: Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.</description>
-      <pubDate>Mon, 14 Dec 2026 19:07:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html</guid>
-    </item>
-    <item>
-      <title>[News / World] Dozens of Miners Missing After Deadly Blast in India</title>
-      <link>https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html</link>
-      <description>NYT — World: Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.</description>
-      <pubDate>Mon, 14 Dec 2026 18:31:39 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html</guid>
-    </item>
-    <item>
-      <title>[Chicago] Tour The World With Holiday Treats From These 6 Chicago Bakeries</title>
-      <link>https://blockclubchicago.org/2026/12/14/tour-the-world-with-holiday-treats-from-these-6-chicago-bakeries/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;Ferrara Bakery&amp;#039;s struffoli are fried dough balls rolled in honey, stacked in a pyramid and covered in sprinkles.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/FerraraStruff</description>
-      <pubDate>Mon, 14 Dec 2026 18:07:06 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/tour-the-world-with-holiday-treats-from-these-6-chicago-bakeries/</guid>
-    </item>
-    <item>
-      <title>[Chicago] Night Heron Wine Bar Opens: ‘Hyde Park Needed Something Like This’</title>
-      <link>https://blockclubchicago.org/2026/12/14/night-heron-wine-bar-opens-hyde-park-needed-something-like-this/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/MG_9189-scaled.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The 55th Street bar has been at capacity in its first month a</description>
-      <pubDate>Mon, 14 Dec 2026 18:03:19 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/night-heron-wine-bar-opens-hyde-park-needed-something-like-this/</guid>
     </item>
     <item>
       <title>[Chicago] Feeling at home postabortion</title>
@@ -584,34 +689,6 @@
       <guid isPermaLink="true">https://www.theparisreview.org/blog/2026/12/14/liar-liar-you-can-see-everything-elizabeth-holmes/</guid>
     </item>
     <item>
-      <title>[News / World] Gunmen kill at least 13 people in guerrilla-controlled region of Colombia</title>
-      <link>https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla</link>
-      <description>The Guardian — World: &lt;p&gt;Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government&lt;/p&gt;&lt;p&gt;At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espriella, to cl</description>
-      <pubDate>Mon, 14 Dec 2026 14:34:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla</guid>
-    </item>
-    <item>
-      <title>[Chicago] How The ‘Super El Niño’ Could Impact Chicago This Winter And Beyond</title>
-      <link>https://blockclubchicago.org/2026/12/14/heard-about-super-el-nino-heres-how-it-could-actually-affect-chicago/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2024/02/022024-Warm-Winter-Weather-Montrose-Beach-Colin-Boyle-2173.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;Chicago has alrea</description>
-      <pubDate>Mon, 14 Dec 2026 14:33:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/heard-about-super-el-nino-heres-how-it-could-actually-affect-chicago/</guid>
-    </item>
-    <item>
-      <title>[Chicago] At Silver Shave Club, South Side Seniors Find ‘Therapy’ In The Barber’s Chair</title>
-      <link>https://blockclubchicago.org/2026/12/14/at-silver-shave-club-south-side-seniors-find-therapy-in-the-barbers-chair/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/120726-Silver-Shave-Club-Colin-Boyle-7309.jpg?fit=1024%2C682&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;For the past few weeks, men 55 and</description>
-      <pubDate>Mon, 14 Dec 2026 14:20:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/at-silver-shave-club-south-side-seniors-find-therapy-in-the-barbers-chair/</guid>
-    </item>
-    <item>
-      <title>[Chicago] Salsa’s Market Faces Uncertain Future As Ravenswood Shop’s Building Could Be Sold</title>
-      <link>https://blockclubchicago.org/2026/12/14/salsas-market-faces-uncertain-future-as-ravenswood-shops-building-could-be-sold/</link>
-      <description>Block Club Chicago: The corner store may have to close or relocate as its building could be put up for sale any day. Neighbors  launched a GoFundMe to help.</description>
-      <pubDate>Mon, 14 Dec 2026 14:12:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/14/salsas-market-faces-uncertain-future-as-ravenswood-shops-building-could-be-sold/</guid>
-    </item>
-    <item>
       <title>[Philosophy] New Digital Editions of Kant’s Writings</title>
       <link>https://dailynous.com/2026/12/14/new-digital-editions-of-kants-writings/</link>
       <description>Daily Nous: &lt;p&gt;Kant Atlas is a new site containing searchable digital transcriptions of the Academy Edition of Kant&amp;#8217;s works&amp;#8212;28 volumes containing over 21,594 pages. Kant Atlas was [&amp;#8230;]&lt;/p&gt;
@@ -627,88 +704,11 @@
       <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services</guid>
     </item>
     <item>
-      <title>[News / World] Earthquake in Northwest China Kills at Least 62</title>
-      <link>https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html</link>
-      <description>NYT — World: Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.</description>
-      <pubDate>Mon, 14 Dec 2026 13:28:09 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html</guid>
-    </item>
-    <item>
       <title>[Philosophy] Online Philosophy Resources Weekly Update</title>
       <link>https://dailynous.com/2026/12/14/online-philosophy-resources-weekly-update-452/</link>
       <description>Daily Nous: &lt;p&gt;New and revised entries at online philosophy resources, new reviews of philosophy books, new podcast episodes, recently published open access philosophy books, and more… . [&amp;#8230;]&lt;/p&gt;
 &lt;p&gt;The post &lt;a href=&quot;https://dailynous.com/2026/12/14/online-philosophy-resources-weekly-update-452/&quot;&gt;Online Ph</description>
       <pubDate>Mon, 14 Dec 2026 13:06:21 +0000</pubDate>
       <guid isPermaLink="true">https://dailynous.com/2026/12/14/online-philosophy-resources-weekly-update-452/</guid>
-    </item>
-    <item>
-      <title>[Chicago] The ‘living experiment’ of survivor-led advocacy</title>
-      <link>https://chicagoreader.com/books/lit-feature/survivor-genius-sheerine-alemzadeh/</link>
-      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;diptych shows books cover on left and author headshot on right&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;777&quot; src=&quot;https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/cover-art-SURVIVOR-GENIUS_diptych.jpg?fit=1024%2C777&amp;amp;ssl=1&quot; width</description>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://chicagoreader.com/books/lit-feature/survivor-genius-sheerine-alemzadeh/</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] Lit Hub Daily: December 14, 2026</title>
-      <link>https://lithub.com/lit-hub-daily-december-14-2026/</link>
-      <description>Literary Hub: In case you forgot to pay attention, these are the 50 biggest literary stories from 2026. &amp;#124; Lit Hub “The Grinch is in the pop-culture, send-up tradition that asks, To whom does Christmas belong? To whom does Saint Nicholas belong?”</description>
-      <pubDate>Mon, 14 Dec 2026 11:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://lithub.com/lit-hub-daily-december-14-2026/</guid>
-    </item>
-    <item>
-      <title>[History] Drunk parsons and rowdy revellers: a short history of Christmas carols</title>
-      <link>https://www.historyextra.com/membership/drunk-parsons-and-rowdy-revellers-a-short-history-of-christmas-carols/</link>
-      <description>HistoryExtra: John Potter explores the surprising origins of our favourite Christmas carols</description>
-      <pubDate>Mon, 14 Dec 2026 11:01:50 +0000</pubDate>
-      <guid isPermaLink="true">https://www.historyextra.com/membership/drunk-parsons-and-rowdy-revellers-a-short-history-of-christmas-carols/</guid>
-    </item>
-    <item>
-      <title>[Philosophy] Do forests feel?</title>
-      <link>https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious</link>
-      <description>Aeon: &lt;p&gt;&lt;img alt=&quot;Photo of a child walking through a sunlit forest filled with white wildflowers and tall green trees in spring.&quot; src=&quot;https://images.aeonmedia.co/images/f5c28046-1ff7-4907-ae9c-ec1897f976b4/do-forests-feel-landscape-1.jpg?width=1200&amp;amp;quality=75&amp;amp;format=auto&quot; /&gt;&lt;/p&gt;&lt;p&gt;From family ne</description>
-      <pubDate>Mon, 14 Dec 2026 11:01:00 +0000</pubDate>
-      <guid isPermaLink="true">https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious</guid>
-    </item>
-    <item>
-      <title>[Philosophy] Liberal absolutism</title>
-      <link>https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america</link>
-      <description>Aeon: &lt;p&gt;&lt;img alt=&quot;Black and white photo of a man in a suit speaking, gesturing with his hand against a chalkboard background.&quot; src=&quot;https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&amp;amp;quality=75&amp;amp;format=auto&quot; /&gt;&lt;/p&gt;&lt;p&gt;The great and misu</description>
-      <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america</guid>
-    </item>
-    <item>
-      <title>[History] Hitler&#x27;s diaries and a bad sex phenomenon: 8 hoaxes that fooled millions</title>
-      <link>https://www.historyextra.com/membership/historical-hoaxes/</link>
-      <description>HistoryExtra: What happens when fiction is presented to the public as fact – and believed? Phil Tinline explores the stories of eight historical hoaxes across newspapers, books and radio</description>
-      <pubDate>Mon, 14 Dec 2026 10:45:45 +0000</pubDate>
-      <guid isPermaLink="true">https://www.historyextra.com/membership/historical-hoaxes/</guid>
-    </item>
-    <item>
-      <title>[News / World] Somalia’s national airline takes off again 35 years after outbreak of civil war</title>
-      <link>https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu</link>
-      <description>The Guardian — World: &lt;p&gt;Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service&lt;/p&gt;&lt;p&gt;Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.&lt;/p&gt;&lt;p&gt;After a ceremony at Aden Abdulle i</description>
-      <pubDate>Mon, 14 Dec 2026 09:57:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] The Comets by Eoin McNamee review – powerful tales from Northern Ireland</title>
-      <link>https://www.theguardian.com/books/2026/dec/14/the-comets-by-eoin-mcnamee-review-powerful-tales-from-northern-ireland</link>
-      <description>The Guardian — Books: &lt;p&gt;Danger, violence and heartbreak combine in an essential collection of shorter fiction spanning decades of love and loss&lt;/p&gt;&lt;p&gt;Mostly grounded in the uneasy borderlands between Northern Ireland and the Irish republic, and often drawing on factual material, Eoin McNamee’s unsettling narratives coul</description>
-      <pubDate>Mon, 14 Dec 2026 07:00:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/books/2026/dec/14/the-comets-by-eoin-mcnamee-review-powerful-tales-from-northern-ireland</guid>
-    </item>
-    <item>
-      <title>[News / World] Human rights must not be afterthought in dealings with Gulf states, EU told</title>
-      <link>https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told</link>
-      <description>The Guardian — World: &lt;p&gt;Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels&lt;/p&gt;&lt;p&gt;The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security.&lt;/p&gt;&lt;p&gt;The EU’s foreign policy chie</description>
-      <pubDate>Mon, 14 Dec 2026 05:00:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told</guid>
-    </item>
-    <item>
-      <title>[News / World] Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88</title>
-      <link>https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88</link>
-      <description>The Guardian — World: &lt;p&gt;Martin was driving force behind creation of international leaders’ summit and Canada’s Liberal prime minister from 2003-06&lt;/p&gt;&lt;p&gt;The former Canadian prime minister Paul Martin, one of the key figures in the creation of the G20, has died at the age of 88.&lt;/p&gt;&lt;p&gt;Martin, who was a member of the Libe</description>
-      <pubDate>Mon, 14 Dec 2026 01:24:02 +0000</pubDate>
-      <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88</guid>
     </item>
 </channel></rss>
