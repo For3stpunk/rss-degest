@@ -3,21 +3,268 @@
   <title>A Character Quiz — Combined Digest</title>
   <link>https://www.acharacterquiz.com</link>
   <description>News, politics, books, history, philosophy, and Chicago — merged into one feed</description>
-  <lastBuildDate>Tue, 22 Dec 2026 18:49:19 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 23:40:23 +0000</lastBuildDate>
   
+    <item>
+      <title>[Politics] Here’s the latest.</title>
+      <link>https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel/heres-the-latest</link>
+      <description>NYT — Politics: </description>
+      <pubDate>Tue, 22 Dec 2026 23:31:03 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/live/2026/12/22/us/trump-eisenkot-israel/heres-the-latest</guid>
+    </item>
+    <item>
+      <title>[Politics] Ohio Republican Concedes Race Flipped by 2,567 Uncounted Votes</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html</link>
+      <description>NYT — Politics: Conspiracy theories proliferated when officials in Lucas County discovered more than 2,500 uncounted votes ahead of a recount that flipped the result in a state legislative race.</description>
+      <pubDate>Tue, 22 Dec 2026 23:26:43 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/ohio-election-uncounted-votes-lucas-county.html</guid>
+    </item>
+    <item>
+      <title>[News / World] On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government</title>
+      <link>https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html</link>
+      <description>NYT — World: The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.</description>
+      <pubDate>Tue, 22 Dec 2026 23:21:32 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump admin redirects millions for water infrastructure from blue states toward Florida, Democrats say</title>
+      <link>https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/</link>
+      <description>The Hill: A group of Democratic senators said Tuesday that the Trump administration is redirecting millions of dollars that would have supported water infrastructure in their states and instead putting them toward a single project in Florida. The Army Corps of Engineers is taking $762 million that would have </description>
+      <pubDate>Tue, 22 Dec 2026 23:15:02 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump Chooses Jarrod Agen, an Energy Official, as Communications Director</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html</link>
+      <description>NYT — Politics: Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.</description>
+      <pubDate>Tue, 22 Dec 2026 23:13:08 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html</guid>
+    </item>
+    <item>
+      <title>[Chicago] Mayor Johnson Calls Council Rivals ‘Malcontents,’ Blasts Their Budget Plan As  ‘Abhorrent’</title>
+      <link>https://blockclubchicago.org/2026/12/22/mayor-johnson-calls-council-rivals-malcontents-blasts-their-budget-plan-as-abhorrent/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/121426-CPD-Novalez-Johnson-Presser-Colin-Boyle-2239.jpg?fit=1024%2C682&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The mayor stopped short </description>
+      <pubDate>Tue, 22 Dec 2026 22:59:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/22/mayor-johnson-calls-council-rivals-malcontents-blasts-their-budget-plan-as-abhorrent/</guid>
+    </item>
+    <item>
+      <title>[News / World] Eisenkot arrives at Mar-a-Lago for first meeting with Trump</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss</link>
+      <description>Al Jazeera: Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.</description>
+      <pubDate>Tue, 22 Dec 2026 22:55:17 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump administration loosens chemical safety reviews</title>
+      <link>https://thehill.com/policy/energy-environment/6298373-epa-loosens-chemical-safety-reviews/</link>
+      <description>The Hill: The Trump administration is loosening safety reviews on chemicals, making changes that critics warn could lead to less stringent regulations of toxic substances. The Environmental Protection Agency (EPA) announced Tuesday it was finalizing a rule to overhaul how it conducts safety reviews for chemic</description>
+      <pubDate>Tue, 22 Dec 2026 22:47:37 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/policy/energy-environment/6298373-epa-loosens-chemical-safety-reviews/</guid>
+    </item>
+    <item>
+      <title>[Politics] US disables commercial cargo vessel in Gulf of Oman</title>
+      <link>https://thehill.com/policy/defense/6298248-us-disables-cargo-vessel-oman/</link>
+      <description>The Hill: U.S. forces positioned in the Middle East disabled a commercial cargo vessel in the Gulf of Oman on Tuesday after the ship’s crew allegedly attempted to violate the U.S. naval blockade on Iranian ports. U.S. Central Command (Centcom) said in a statement Tuesday that a U.S. military aircraft fired pr</description>
+      <pubDate>Tue, 22 Dec 2026 22:38:55 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/policy/defense/6298248-us-disables-cargo-vessel-oman/</guid>
+    </item>
+    <item>
+      <title>[News / World] US approves $12bn ballistic warning system for Saudi Arabia: What we know</title>
+      <link>https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss</link>
+      <description>Al Jazeera: The State Department said the proposed sale would advance US foreign policy and national security goals.</description>
+      <pubDate>Tue, 22 Dec 2026 22:36:31 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] Schumer prods Vance to take on corporate America</title>
+      <link>https://thehill.com/newsletters/business-economy/6298327-schumer-prods-vance-corporate-america/</link>
+      <description>The Hill: {beacon} Business &amp;#038; Economy Business &amp;#038; Economy &amp;#8202; The Big Story&amp;#160; Schumer prods Vance to take on corporate America Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) held Vice President Vance&amp;#8217;s feet to the fire on Monday evening, accusing the Republican of performatively</description>
+      <pubDate>Tue, 22 Dec 2026 22:29:19 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/newsletters/business-economy/6298327-schumer-prods-vance-corporate-america/</guid>
+    </item>
+    <item>
+      <title>[Politics] In Congress, Trump’s Republican Trifecta Limps to the Finish</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html</link>
+      <description>NYT — Politics: Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.</description>
+      <pubDate>Tue, 22 Dec 2026 22:24:58 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html</guid>
+    </item>
+    <item>
+      <title>[News / World] Crane falls onto six-storey apartment building in Istanbul</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss</link>
+      <description>Al Jazeera: A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.</description>
+      <pubDate>Tue, 22 Dec 2026 22:17:06 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda</title>
+      <link>https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Israel&#x27;s new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</description>
+      <pubDate>Tue, 22 Dec 2026 22:17:03 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Mexico’s president condemns death of another Mexican in US ICE custody</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss</link>
+      <description>Al Jazeera: ‘It is outrageous’
+Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.</description>
+      <pubDate>Tue, 22 Dec 2026 22:13:39 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump’s planned purchase of Red Cross complex sparks widespread outrage</title>
+      <link>https://thehill.com/homenews/administration/6298255-trump-red-cross-sale-backlash/</link>
+      <description>The Hill: President Trump’s planned takeover of the Red Cross headquarters in Washington, D.C., is drawing backlash and a likely legal battle as the president expands his push to give the capital a makeover in his image.&amp;#160;&amp;#160; Rep. Joaquin Castro (D-Texas) called the proposed sale of the Red Cross prope</description>
+      <pubDate>Tue, 22 Dec 2026 22:06:33 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/homenews/administration/6298255-trump-red-cross-sale-backlash/</guid>
+    </item>
+    <item>
+      <title>[News / World] More than 70 quarantined in Swiss border city after measles outbreak</title>
+      <link>https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss</link>
+      <description>Al Jazeera: More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.</description>
+      <pubDate>Tue, 22 Dec 2026 22:06:12 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[Politics] USC ordered to pay $25M after jury finds rankings manipulation harmed students</title>
+      <link>https://thehill.com/regulation/court-battles/6298116-usc-graduates-win-millions-ranking-fraud/</link>
+      <description>The Hill: A federal jury awarded a group of University of Southern California (USC) graduates nearly $25 million after finding the school promoted “fraudulent rankings” of its online graduate program to attract students. Jurors found USC liable Monday for malice, oppression and fraud resulting from the allege</description>
+      <pubDate>Tue, 22 Dec 2026 21:59:01 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/regulation/court-battles/6298116-usc-graduates-win-millions-ranking-fraud/</guid>
+    </item>
+    <item>
+      <title>[Politics] Trump administration limits tax credits for some immigrants</title>
+      <link>https://thehill.com/business/6298227-irs-restricts-migrant-tax-credits/</link>
+      <description>The Hill: The Treasury Department and IRS restricted access Monday to multiple refundable tax credits for certain immigrants, part of the Trump administration’s efforts to bar noncitizens from receiving federal benefits. The final rule from the Treasury Department and IRS tighten eligibility restrictions for </description>
+      <pubDate>Tue, 22 Dec 2026 21:52:15 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/business/6298227-irs-restricts-migrant-tax-credits/</guid>
+    </item>
+    <item>
+      <title>[Politics] Pentagon Ignores Own Rules to Approve a Musical Performance at Turning Point USA Event</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html</link>
+      <description>NYT — Politics: Under Defense Secretary Pete Hegseth’s leadership, the Pentagon has blurred the line between nonpartisan policy, political and religious events.</description>
+      <pubDate>Tue, 22 Dec 2026 21:48:54 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/pentagon-ignores-rules-performances.html</guid>
+    </item>
+    <item>
+      <title>[Politics] FCC appeals order blocking early review of ABC licenses</title>
+      <link>https://thehill.com/regulation/court-battles/6298214-fcc-abc-early-license-review-appeal/</link>
+      <description>The Hill: The Federal Communications Commission (FCC) on Monday appealed a federal judge’s order blocking the agency from conducting an early review of broadcast licenses belonging to several local ABC stations across the country. U.S. District Judge Loren AliKhan barred the FCC last month from taking further</description>
+      <pubDate>Tue, 22 Dec 2026 21:45:14 +0000</pubDate>
+      <guid isPermaLink="true">https://thehill.com/regulation/court-battles/6298214-fcc-abc-early-license-review-appeal/</guid>
+    </item>
+    <item>
+      <title>[News / World] Maradona’s medical team sentenced over football legend’s death</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss</link>
+      <description>Al Jazeera: A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.</description>
+      <pubDate>Tue, 22 Dec 2026 21:34:26 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</title>
+      <link>https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.</description>
+      <pubDate>Tue, 22 Dec 2026 21:32:03 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Father tries to build a life in Spain after Israel killed his wife and son</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss</link>
+      <description>Al Jazeera: Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.</description>
+      <pubDate>Tue, 22 Dec 2026 21:31:52 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Are Hezbollah protests an existential fight?</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss</link>
+      <description>Al Jazeera: “Hezbollah has made it existential”. Tensions between Hezbollah and the Lebanese state are escalating again.</description>
+      <pubDate>Tue, 22 Dec 2026 21:26:19 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] Trump confirms deal to sell historic building near White House to his library foundation</title>
+      <link>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.</description>
+      <pubDate>Tue, 22 Dec 2026 21:08:21 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
     <item>
       <title>[News / World] Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.</title>
       <link>https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html</link>
       <description>NYT — World: The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.</description>
-      <pubDate>Tue, 22 Dec 2026 18:40:59 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:00:49 +0000</pubDate>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html</guid>
     </item>
     <item>
-      <title>[Politics] Xbox resolves outage that left players locked out of GTA 6, other games</title>
-      <link>https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/</link>
-      <description>The Hill: Video game company Xbox said Tuesday it had resolved a major outage for users attempting to sign into their account, which left many unable to play popular games on the online platform. &amp;#8220;Sign-in and other online services have now recovered. Thank you for your patience today, and we&amp;#8217;re so</description>
-      <pubDate>Tue, 22 Dec 2026 18:35:24 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/policy/technology/6296863-xbox-service-outage-grand-theft-auto/</guid>
+      <title>[Politics] U.S. Chips Powered Iranian Drones That Attacked American Forces</title>
+      <link>https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html</link>
+      <description>NYT — Politics: Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.</description>
+      <pubDate>Tue, 22 Dec 2026 21:00:05 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Eisenkot to Give Trump Symbolic Gifts in Their First Meeting</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html</link>
+      <description>NYT — Politics: A tree statue, one of the offerings, includes a dedication referring to the prime minister’s son, who died in combat in Gaza in the war against Hamas in 2023.</description>
+      <pubDate>Tue, 22 Dec 2026 20:44:33 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/eisenkot-trump-gift.html</guid>
+    </item>
+    <item>
+      <title>[Politics] Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government</title>
+      <link>https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html</link>
+      <description>NYT — Politics: Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.</description>
+      <pubDate>Tue, 22 Dec 2026 20:44:01 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html</guid>
+    </item>
+    <item>
+      <title>[News / World] What to Know About the Anti-Government Protests in Israel</title>
+      <link>https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</link>
+      <description>NYT — World: Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.</description>
+      <pubDate>Tue, 22 Dec 2026 20:41:36 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</guid>
+    </item>
+    <item>
+      <title>[News / World] SpaceX makes historic double catch of Starship rocket</title>
+      <link>https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: The catch of Starship Flight 16&#x27;s upper stage marks the first time both stages of an orbital rocket have been recovered.</description>
+      <pubDate>Tue, 22 Dec 2026 20:13:34 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[News / World] What we know about Ukraine&#x27;s new ballistic missile</title>
+      <link>https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>BBC News — World: President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.</description>
+      <pubDate>Tue, 22 Dec 2026 20:04:03 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&amp;at_campaign=rss</guid>
+    </item>
+    <item>
+      <title>[Chicago] Noisy tourist helicopters disrupt Pilsen, alderman proposes landing surcharge</title>
+      <link>https://chicagoreader.com/news/noisy-chicago-helicopter-tours-disrupt-pilsen/</link>
+      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;768&quot; src=&quot;https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/IMG_2187_crop.jpg?fit=1024%2C768&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;
+&lt;p&gt;The whir of helicopters over Pilsen doesn’t seem to stop, s</description>
+      <pubDate>Tue, 22 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://chicagoreader.com/news/noisy-chicago-helicopter-tours-disrupt-pilsen/</guid>
+    </item>
+    <item>
+      <title>[Chicago] Third Coast International Audio Festival To Dissolve At End Of Year</title>
+      <link>https://blockclubchicago.org/2026/12/22/third-coast-international-audio-festival-to-dissolve-at-end-of-year/</link>
+      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;645&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/849058128_17953802181267621_7326682148103593008_n-scaled.jpg?fit=1024%2C645&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The audio documenta</description>
+      <pubDate>Tue, 22 Dec 2026 19:40:00 +0000</pubDate>
+      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/22/third-coast-international-audio-festival-to-dissolve-at-end-of-year/</guid>
+    </item>
+    <item>
+      <title>[Books &amp; Literature] Calgary Flames goalie Devin Cooley traded a puck for some Kierkegaard.</title>
+      <link>https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/</link>
+      <description>Literary Hub: There are some things I expect to see soaring through the air above a hockey rink—a slapped puck, a lobbed beer, a knocked free tooth—but a book by Kierkegaard was not one of them. But that’s exactly what happened over</description>
+      <pubDate>Tue, 22 Dec 2026 19:29:52 +0000</pubDate>
+      <guid isPermaLink="true">https://lithub.com/calgary-flames-goalie-devin-cooley-traded-a-puck-for-some-kierkegaard/</guid>
+    </item>
+    <item>
+      <title>[News / World] Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders</title>
+      <link>https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html</link>
+      <description>NYT — World: The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.</description>
+      <pubDate>Tue, 22 Dec 2026 19:28:04 +0000</pubDate>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html</guid>
     </item>
     <item>
       <title>[News / World] In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned</title>
@@ -27,55 +274,6 @@
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html</guid>
     </item>
     <item>
-      <title>[Politics] Marco Rubio threatens to remove Somali refugees who came to US legally</title>
-      <link>https://thehill.com/opinion/lindseys-lens/6297272-marco-rubio-threatens-to-remove-somali-refugees-who-came-to-us-legally/</link>
-      <description>The Hill: There&#x27;s a difference between holding individuals accountable who are implicit in fraud in Minnesota and assigning collective blame to an entire Somali population.</description>
-      <pubDate>Tue, 22 Dec 2026 18:30:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/opinion/lindseys-lens/6297272-marco-rubio-threatens-to-remove-somali-refugees-who-came-to-us-legally/</guid>
-    </item>
-    <item>
-      <title>[News / World] What to Know About the Anti-Government Protests in Israel</title>
-      <link>https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</link>
-      <description>NYT — World: Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.</description>
-      <pubDate>Tue, 22 Dec 2026 18:24:40 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister</title>
-      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html</link>
-      <description>NYT — Politics: The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.</description>
-      <pubDate>Tue, 22 Dec 2026 18:18:53 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html</guid>
-    </item>
-    <item>
-      <title>[News / World] Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders</title>
-      <link>https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html</link>
-      <description>NYT — World: The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.</description>
-      <pubDate>Tue, 22 Dec 2026 18:18:15 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Huang says he’s ‘100 percent’ back as Nvidia CEO</title>
-      <link>https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/</link>
-      <description>The Hill: Nvidia CEO Jensen Huang confirmed he was “100 percent” back as head of the company after his temporary resignation in November over his extramarital affair with an accused Chinese intelligence asset and his firm’s alleged involvement in a scheme to divert sensitive AI chips to China.&amp;#160; Appearing</description>
-      <pubDate>Tue, 22 Dec 2026 18:11:47 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/policy/technology/6297669-huang-discusses-ai-chip-scandal/</guid>
-    </item>
-    <item>
-      <title>[Politics] Trump task force says tools already in place to protect against AI threats</title>
-      <link>https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/</link>
-      <description>The Hill: The Trump administration is doubling down on its position that federal laws already exist to manage the potential risks around artificial intelligence, stating in a new memo the government should be &amp;#8220;vigorously&amp;#8221; enforcing existing criminal, civil and regulatory rules. In a 19-page memo r</description>
-      <pubDate>Tue, 22 Dec 2026 18:06:17 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/policy/technology/6297227-trump-si-force-ai-memo/</guid>
-    </item>
-    <item>
-      <title>[Politics] JD Vance booed at AmFest, dares hecklers to face him: ‘Get your a‑‑ up here!’</title>
-      <link>https://thehill.com/opinion/robbys-radar/6296959-jd-vance-booed-at-amfest-dares-hecklers-to-face-him-get-your-a-up-here/</link>
-      <description>The Hill: What does Vance need to do to secure the nomination and win the presidency?</description>
-      <pubDate>Tue, 22 Dec 2026 18:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/opinion/robbys-radar/6296959-jd-vance-booed-at-amfest-dares-hecklers-to-face-him-get-your-a-up-here/</guid>
-    </item>
-    <item>
       <title>[News / World] Six members of Maradona&#x27;s medical team guilty of contributing to his death</title>
       <link>https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss</link>
       <description>BBC News — World: Maradona died while recovering at home from brain surgery to remove a blood clot.</description>
@@ -83,53 +281,11 @@
       <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&amp;at_campaign=rss</guid>
     </item>
     <item>
-      <title>[Politics] Live updates: Administration’s Red Cross building sale sparks protest; Trump, Eisenkot to meet</title>
-      <link>https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/</link>
-      <description>The Hill: President Trump on Tuesday will have his first sit-down with new Israeli Prime Minister Gadi Eisenkot, at Mar-a-Lago in Florida. The meeting comes amid violent protests in Israel — partly instigated by former Prime Minister Benjamin Netanyahu — and uncertainty about how the new government will lead.</description>
-      <pubDate>Tue, 22 Dec 2026 17:55:40 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/administration/6296224-live-updates-trump-eisenkot-dc-red-cross/</guid>
-    </item>
-    <item>
       <title>[News / World] CDC releases a measles-response plan, but it&#x27;s short on specifics</title>
       <link>https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics</link>
       <description>NPR News: The CDC&#x27;s plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.</description>
       <pubDate>Tue, 22 Dec 2026 17:51:18 +0000</pubDate>
       <guid isPermaLink="true">https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics</guid>
-    </item>
-    <item>
-      <title>[News / World] ‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’</title>
-      <link>https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss</link>
-      <description>Al Jazeera: Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.</description>
-      <pubDate>Tue, 22 Dec 2026 17:50:37 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[Politics] Democrats announce plans to run for Morrison House seat after Klobuchar picks for Senate</title>
-      <link>https://thehill.com/homenews/campaign/6297522-democrats-run-morrison-house-seat/</link>
-      <description>The Hill: Two Democrats have announced their plans to run for Rep. Kelly Morrison’s (D-Minn.) seat, which will open after she was appointed to replace Minnesota Gov.-elect Amy Klobuchar (D) in the Senate. Morrison, an OB-GYN who has represented Minnesota’s 3rd Congressional District since 2025, was picked by </description>
-      <pubDate>Tue, 22 Dec 2026 17:47:44 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/homenews/campaign/6297522-democrats-run-morrison-house-seat/</guid>
-    </item>
-    <item>
-      <title>[Politics] Trump Says Administration Agreed to Sell Red Cross HQ to His Library for $25 Million</title>
-      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html</link>
-      <description>NYT — Politics: President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.</description>
-      <pubDate>Tue, 22 Dec 2026 17:46:18 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html</guid>
-    </item>
-    <item>
-      <title>[Politics] U.S. Ramps Up Planning for Possible Strikes on Cuba</title>
-      <link>https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html</link>
-      <description>NYT — Politics: The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.</description>
-      <pubDate>Tue, 22 Dec 2026 17:45:24 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html</guid>
-    </item>
-    <item>
-      <title>[Politics] CDC unveils 5-part plan to stop measles outbreak</title>
-      <link>https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/</link>
-      <description>The Hill: The Centers for Disease Control and Prevention (CDC) on Tuesday laid out a long-term, five-part framework strategy to regain the U.S.’s measles elimination status, after it lost this long-held distinction amid an ongoing nationwide outbreak last month.  The plan includes boosting vaccination rates, </description>
-      <pubDate>Tue, 22 Dec 2026 17:44:32 +0000</pubDate>
-      <guid isPermaLink="true">https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan/</guid>
     </item>
     <item>
       <title>[Philosophy] Alvin Plantinga (1932-2026)</title>
@@ -140,13 +296,6 @@
       <guid isPermaLink="true">https://dailynous.com/2026/12/22/alvin-plantinga-1932-2026/</guid>
     </item>
     <item>
-      <title>[News / World] India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine</title>
-      <link>https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss</link>
-      <description>Al Jazeera: India&amp;#039;s Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.</description>
-      <pubDate>Tue, 22 Dec 2026 17:30:41 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss</guid>
-    </item>
-    <item>
       <title>[Chicago] Council Bloc Revises Alternative Budget That Mayor Said Could Have Forced Library Closures</title>
       <link>https://blockclubchicago.org/2026/12/22/18-library-branches-would-close-under-council-budget-plan-commissioner-warns/</link>
       <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/120326-Kelly-Branch-Library-Colin-Boyle-5580.jpg?fit=1024%2C682&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;The original proposal from the </description>
@@ -154,46 +303,11 @@
       <guid isPermaLink="true">https://blockclubchicago.org/2026/12/22/18-library-branches-would-close-under-council-budget-plan-commissioner-warns/</guid>
     </item>
     <item>
-      <title>[News / World] Israeli attacks kill five Palestinians across Gaza</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss</link>
-      <description>Al Jazeera: Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.</description>
-      <pubDate>Tue, 22 Dec 2026 17:15:14 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Houthis and Yemen government trade blame after strike kills 17</title>
-      <link>https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.</description>
-      <pubDate>Tue, 22 Dec 2026 17:11:51 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
       <title>[News / World] Icelandic Police Kill Polar Bears That Came Ashore</title>
       <link>https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html</link>
       <description>NYT — World: Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.</description>
       <pubDate>Tue, 22 Dec 2026 16:46:22 +0000</pubDate>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html</guid>
-    </item>
-    <item>
-      <title>[News / World] Spain&#x27;s Supreme Court upholds Luis Rubiales conviction over World Cup kiss</title>
-      <link>https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.</description>
-      <pubDate>Tue, 22 Dec 2026 16:41:08 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Maradona doctors given prison terms of up to 10 years over his death</title>
-      <link>https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss</link>
-      <description>Al Jazeera: Six members of the Argentinean football legend&amp;#039;s medical team were convicted on charges related to his death in 2020.</description>
-      <pubDate>Tue, 22 Dec 2026 16:40:36 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Mystery drone attack kills one Iraqi and three Iranians: What do we know?</title>
-      <link>https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss</link>
-      <description>Al Jazeera: Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.</description>
-      <pubDate>Tue, 22 Dec 2026 16:35:18 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss</guid>
     </item>
     <item>
       <title>[News / World] OpenAI agents wrote poetry and organized a &#x27;wedding&#x27;</title>
@@ -210,13 +324,6 @@
       <guid isPermaLink="true">https://chicagoreader.com/performing-arts/theater/theater-review/hairspray-music-theater-works/</guid>
     </item>
     <item>
-      <title>[News / World] Diego Maradona: The people’s anti-colonial footballer</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss</link>
-      <description>Al Jazeera: Al Jazeera’s Ahmed Ghoneim explores how Maradona’s anti-colonial politics helped shape his larger-than-life legend.</description>
-      <pubDate>Tue, 22 Dec 2026 16:03:58 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/diego-maradona-the-peoples-anti-colonial-footballer?traffic_source=rss</guid>
-    </item>
-    <item>
       <title>[News / World] Six members of Diego Maradona’s medical team convicted over footballer’s death</title>
       <link>https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death</link>
       <description>The Guardian — World: &lt;p&gt;Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide&lt;/p&gt;&lt;p&gt;A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2</description>
@@ -224,25 +331,11 @@
       <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death</guid>
     </item>
     <item>
-      <title>[News / World] India’s coal mine disaster: Families clash with government over delays</title>
-      <link>https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss</link>
-      <description>Al Jazeera: Explosion renews calls to end private-sector involvement as government confirms 58 missing, 36 bodies recovered.</description>
-      <pubDate>Tue, 22 Dec 2026 15:55:13 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss</guid>
-    </item>
-    <item>
       <title>[Books &amp; Literature] Puzzle book Murdoku is UK Christmas No 1 bestseller</title>
       <link>https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller</link>
       <description>The Guardian — Books: &lt;p&gt;The book, which combines sudoku and murder mystery, sold roughly one copy every 15 seconds last week&lt;/p&gt;&lt;p&gt;M Garand’s Murdoku has scored the literary world’s Christmas No 1, making it only the second mystery puzzle book to top the festive chart.&lt;/p&gt;&lt;p&gt;Murdoku sold 39,939 copies in the seven days </description>
       <pubDate>Tue, 22 Dec 2026 15:51:34 +0000</pubDate>
       <guid isPermaLink="true">https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller</guid>
-    </item>
-    <item>
-      <title>[News / World] Fifth baby dies from cold as Israel restricts aid to Gaza</title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss</link>
-      <description>Al Jazeera: Five babies have died from hypothermia in Gaza in just six weeks, as Israel continues restrictions on aid.</description>
-      <pubDate>Tue, 22 Dec 2026 15:50:33 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/22/fifth-baby-dies-from-cold-as-israel-restricts-aid-to-gaza?traffic_source=rss</guid>
     </item>
     <item>
       <title>[News / World] Watchdogs, Democrats slam Trump&#x27;s plan to sell Red Cross D.C. HQ to his foundation</title>
@@ -266,20 +359,6 @@
       <guid isPermaLink="true">https://chicagoreader.com/performing-arts/theater/theater-review/other-cinderella-2026-black-ensemble-theater/</guid>
     </item>
     <item>
-      <title>[Politics] Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid</title>
-      <link>https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html</link>
-      <description>NYT — Politics: The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.</description>
-      <pubDate>Tue, 22 Dec 2026 15:28:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html</guid>
-    </item>
-    <item>
-      <title>[News / World] Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire</title>
-      <link>https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.</description>
-      <pubDate>Tue, 22 Dec 2026 15:18:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
       <title>[Chicago] Beau O’Reilly tackles Dickens, Beckett, and Jerry Garcia in The Rose Is Off the Bloom</title>
       <link>https://chicagoreader.com/performing-arts/theater/theater-review/rose-is-off-the-bloom-beau-oreilly/</link>
       <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;A middle aged man in a gray shirt and black shirt, wearing a top hat, stands left. A woman in a blue eerie face mask stands ight.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;576&quot; src=&quot;https://i0.wp.com/chicagoreader.com/wp-content/uploads/2026/12/Ed</description>
@@ -292,13 +371,6 @@
       <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/08/5Z6A9190-scaled.jpeg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;District leaders are zeroing in on two neighborhoods — Aust</description>
       <pubDate>Tue, 22 Dec 2026 15:12:00 +0000</pubDate>
       <guid isPermaLink="true">https://blockclubchicago.org/2026/12/22/chicago-public-schools-tests-community-led-school-planning-as-enrollment-declines/</guid>
-    </item>
-    <item>
-      <title>[Politics] In the Redistricting Fight, Republicans and Democrats Play a Game of Chicken</title>
-      <link>https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html</link>
-      <description>NYT — Politics: Democrats are debating whether to use their new power to try to ban partisan gerrymandering or to press their advantage. And both parties want to see who makes the first move.</description>
-      <pubDate>Tue, 22 Dec 2026 15:09:27 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/redistricting-democrats-republicans-cold-war.html</guid>
     </item>
     <item>
       <title>[Chicago] Record-Breaking Warmth Expected Ahead Of Chilly Christmas</title>
@@ -321,13 +393,6 @@
 &lt;p&gt;It all bega</description>
       <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://chicagoreader.com/food/monday-night-foodball/new-winter-2027-monday-night-foodball-schedule-tribute-thattu/</guid>
-    </item>
-    <item>
-      <title>[Politics] Hegseth Summoned to Testify Before Senate Panel in January</title>
-      <link>https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html</link>
-      <description>NYT — Politics: Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.</description>
-      <pubDate>Tue, 22 Dec 2026 14:47:00 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html</guid>
     </item>
     <item>
       <title>[News / World] As famine looms, the people of the world&#x27;s youngest nation are losing hope</title>
@@ -364,13 +429,6 @@
 &lt;p&gt;The post &lt;a href=&quot;https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humbold</description>
       <pubDate>Tue, 22 Dec 2026 14:07:58 +0000</pubDate>
       <guid isPermaLink="true">https://dailynous.com/2026/12/22/two-philosophers-in-inaugural-class-of-humboldt-research-professors/</guid>
-    </item>
-    <item>
-      <title>[News / World] New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda</title>
-      <link>https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: Israel&#x27;s new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</description>
-      <pubDate>Tue, 22 Dec 2026 14:07:48 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&amp;at_campaign=rss</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] Book Riot’s Deals of the Day for December 22, 2026</title>
@@ -418,20 +476,6 @@
       <guid isPermaLink="true">https://blockclubchicago.org/2026/12/22/invictus-theatre-clears-director-of-abuse-without-interviewing-his-accuser/</guid>
     </item>
     <item>
-      <title>[Chicago] Morgan Park Commons To Break Ground In January, Bringing Housing And Retail To Vacant Lot</title>
-      <link>https://blockclubchicago.org/2026/12/22/morgan-park-commons-to-break-ground-in-january-bringing-housing-and-retail-to-vacant-lot/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;Phase one of the Morgan Park Commons, which will include two residential buildings and the dedication of new city streets, will break ground in January.&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;682&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaw</description>
-      <pubDate>Tue, 22 Dec 2026 13:44:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/22/morgan-park-commons-to-break-ground-in-january-bringing-housing-and-retail-to-vacant-lot/</guid>
-    </item>
-    <item>
-      <title>[Chicago] One Chicago Gas Station, 3 Million Lottery Tickets, $3 Million Lost</title>
-      <link>https://blockclubchicago.org/2026/12/22/one-chicago-gas-station-3-million-lottery-tickets-3-million-lost/</link>
-      <description>Block Club Chicago: &lt;figure&gt;&lt;img alt=&quot;&quot; class=&quot;attachment-rss-image-size size-rss-image-size wp-post-image&quot; height=&quot;683&quot; src=&quot;https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/12/HiRes_lottery_102626_1-VH-scaled.jpg?fit=1024%2C683&amp;amp;ssl=1&quot; width=&quot;1024&quot; /&gt;&lt;/figure&gt;Local gamblers think the station is lucky, </description>
-      <pubDate>Tue, 22 Dec 2026 13:44:00 +0000</pubDate>
-      <guid isPermaLink="true">https://blockclubchicago.org/2026/12/22/one-chicago-gas-station-3-million-lottery-tickets-3-million-lost/</guid>
-    </item>
-    <item>
       <title>[News / World] Stalled rule at secretive export control office highlights U.S. AI chips dysfunction</title>
       <link>https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule</link>
       <description>NPR News: Current and former officials at Commerce&#x27;s Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.</description>
@@ -472,13 +516,6 @@
       <description>BBC News — World: Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are &quot;baseless&quot;.</description>
       <pubDate>Tue, 22 Dec 2026 12:57:35 +0000</pubDate>
       <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&amp;at_campaign=rss</guid>
-    </item>
-    <item>
-      <title>[News / World] Iran blames US for deadly drone strike in Iraq</title>
-      <link>https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss</link>
-      <description>BBC News — World: The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.</description>
-      <pubDate>Tue, 22 Dec 2026 12:47:13 +0000</pubDate>
-      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&amp;at_campaign=rss</guid>
     </item>
     <item>
       <title>[History] Katherine Parr: The forgotten radical behind Elizabeth I</title>
@@ -537,20 +574,6 @@
       <guid isPermaLink="true">https://bookriot.com/empowering-writers-across-all-genres/</guid>
     </item>
     <item>
-      <title>[News / World] Latin America’s Oldest Democracy is Facing a Stress Test</title>
-      <link>https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html</link>
-      <description>NYT — World: Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.</description>
-      <pubDate>Tue, 22 Dec 2026 10:00:39 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html</guid>
-    </item>
-    <item>
-      <title>[Politics] Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates</title>
-      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html</link>
-      <description>NYT — Politics: The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.</description>
-      <pubDate>Tue, 22 Dec 2026 10:00:34 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html</guid>
-    </item>
-    <item>
       <title>[Books &amp; Literature] Queer Sports Romance Books from the Ring to the Court to the Rink</title>
       <link>https://bookriot.com/lgbtq-sports-romance-books/</link>
       <description>Book Riot: Katie Chandler, the author of queer tennis romances Backhanded Compliments and Triple Threat recommends more queer sports romance books.</description>
@@ -591,13 +614,6 @@
       <description>HistoryExtra: Penny Bradshaw reveals how the beloved children&#x27;s author was also a scientist, entrepreneur and conservationist</description>
       <pubDate>Tue, 22 Dec 2026 08:58:15 +0000</pubDate>
       <guid isPermaLink="true">https://www.historyextra.com/membership/beatrix-potter-forgotten-legacy-podcast/</guid>
-    </item>
-    <item>
-      <title>[Politics] Red Cross Seeks Trump Administration Meeting Over Sale of D.C. Headquarters</title>
-      <link>https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html</link>
-      <description>NYT — Politics: The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.</description>
-      <pubDate>Tue, 22 Dec 2026 08:50:54 +0000</pubDate>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html</guid>
     </item>
     <item>
       <title>[Books &amp; Literature] The Most Popular Lit Hub Stories of 2026</title>
@@ -656,13 +672,6 @@
       <guid isPermaLink="true">https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting</guid>
     </item>
     <item>
-      <title>[Chicago] It’s always time to hear the eternal voice of Shirley Wahls</title>
-      <link>https://chicagoreader.com/music/the-secret-history-of-chicago-music/shirley-wahls-gospel-soul-marovich-crying-argo-ward-norwood-singers/</link>
-      <description>Chicago Reader: &lt;figure&gt;&lt;img alt=&quot;A black-and-white hand-drawn portrait of gospel and soul singer Shirley Wahls, embedded in a cropped version of the title card for the Secret History of Chicago Music; she&amp;#039;s wearing a dark spangled sleeveless top and a wide smile, and her dark hair is pressed into neat, gentle</description>
-      <pubDate>Mon, 21 Dec 2026 23:17:44 +0000</pubDate>
-      <guid isPermaLink="true">https://chicagoreader.com/music/the-secret-history-of-chicago-music/shirley-wahls-gospel-soul-marovich-crying-argo-ward-norwood-singers/</guid>
-    </item>
-    <item>
       <title>[News / World] King of Egyptian pop Mohamed Mounir dies aged 72</title>
       <link>https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies</link>
       <description>The Guardian — World: &lt;p&gt;Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres&lt;/p&gt;&lt;p&gt;The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Mon</description>
@@ -704,12 +713,5 @@
       <description>The Guardian — Books: &lt;p&gt;The queen of crime is famous for her biggest hits – And Then There Were None, Death on the Nile – but were they her best? The authorised Poirot writer picks her ultimate top 10&lt;/p&gt;&lt;p&gt;An apparently harmless vicar is murdered at an actor’s dinner party, and no one can think of any reason why anyone</description>
       <pubDate>Mon, 21 Dec 2026 12:00:34 +0000</pubDate>
       <guid isPermaLink="true">https://www.theguardian.com/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked</guid>
-    </item>
-    <item>
-      <title>[Books &amp; Literature] Lit Hub Daily: December 21, 2026</title>
-      <link>https://lithub.com/lit-hub-daily-december-21-2026/</link>
-      <description>Literary Hub: Megan Marshall explores the history of women biographers (who write biographies of women). &amp;#124; Lit Hub Criticism Ukrainian writers Volodymyr Rafeyenko, Mark Andryczyk, Serhiy Zhadan, Yevgenia Belorusets, Eugene Ostashevsky and Andrey Kurkov discuss language and war at The Center for</description>
-      <pubDate>Mon, 21 Dec 2026 11:30:52 +0000</pubDate>
-      <guid isPermaLink="true">https://lithub.com/lit-hub-daily-december-21-2026/</guid>
     </item>
 </channel></rss>
